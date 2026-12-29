@@ -1,0 +1,1511 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <link href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://coefficientgiving.org/wp-content/themes/coefficient-giving/dist/css/app.02453d9b.css" type="text/css">
+
+        <link rel="apple-touch-icon" sizes="180x180" href="/wp-content/themes/coefficient-giving/public/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/wp-content/themes/coefficient-giving/public/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/wp-content/themes/coefficient-giving/public/favicons/favicon-16x16.png">
+    <link rel="shortcut icon" href="/wp-content/themes/coefficient-giving/public/favicons/favicon.ico">
+    <link rel="manifest" href="/wp-content/themes/coefficient-giving/public/favicons/site.webmanifest">
+    <meta name="theme-color" content="#064D49">
+
+          <meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+<script id="cookieyes" type="text/javascript" src="https://cdn-cookieyes.com/client_data/f15cab84201c16d08314588f115de68c/script.js"></script>
+<!-- Google Tag Manager for WordPress by gtm4wp.com -->
+<script data-cfasync="false" data-pagespeed-no-defer>
+	var gtm4wp_datalayer_name = "dataLayer";
+	var dataLayer = dataLayer || [];
+</script>
+<!-- End Google Tag Manager for WordPress by gtm4wp.com -->    <!-- Google Tag Manager -->
+    <script>
+        window.dataLayer = window.dataLayer || [];
+    </script>
+    <script>
+        (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id=' + i + dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-MN7FMFSM');
+    </script>
+    <!-- End Google Tag Manager -->
+    
+	<!-- This site is optimized with the Yoast SEO Premium plugin v28.2 (Yoast SEO v28.3) - https://yoast.com/product/yoast-seo-premium-wordpress/ -->
+	<title>How Accurate Are Our Predictions? | Coefficient Giving</title>
+	<link rel="canonical" href="https://coefficientgiving.org/research/how-accurate-are-our-predictions/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="How Accurate Are Our Predictions?" />
+	<meta property="og:description" content="When investigating a grant, Coefficient staff often make probabilistic predictions about its outcomes. This post explains our internal forecasting and presents data on the accuracy of our predictions." />
+	<meta property="og:url" content="https://coefficientgiving.org/research/how-accurate-are-our-predictions/" />
+	<meta property="og:site_name" content="Coefficient Giving" />
+	<meta property="article:modified_time" content="2025-11-13T10:45:48+00:00" />
+	<meta property="og:image" content="https://coefficientgiving.org/wp-content/uploads/Calibration-curve-e1654482311518.png" />
+	<meta property="og:image:width" content="1047" />
+	<meta property="og:image:height" content="495" />
+	<meta property="og:image:type" content="image/png" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:label1" content="Est. reading time" />
+	<meta name="twitter:data1" content="19 minutes" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"WebPage","@id":"https:\/\/coefficientgiving.org\/research\/how-accurate-are-our-predictions\/","url":"https:\/\/coefficientgiving.org\/research\/how-accurate-are-our-predictions\/","name":"How Accurate Are Our Predictions? | Coefficient Giving","isPartOf":{"@id":"https:\/\/coefficientgiving.org\/#website"},"primaryImageOfPage":{"@id":"https:\/\/coefficientgiving.org\/research\/how-accurate-are-our-predictions\/#primaryimage"},"image":{"@id":"https:\/\/coefficientgiving.org\/research\/how-accurate-are-our-predictions\/#primaryimage"},"thumbnailUrl":"https:\/\/coefficientgiving.org\/wp-content\/uploads\/Calibration-curve-e1654482311518.png","datePublished":"2022-06-16T05:12:51+00:00","dateModified":"2025-11-13T10:45:48+00:00","breadcrumb":{"@id":"https:\/\/coefficientgiving.org\/research\/how-accurate-are-our-predictions\/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https:\/\/coefficientgiving.org\/research\/how-accurate-are-our-predictions\/"]}]},{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/coefficientgiving.org\/research\/how-accurate-are-our-predictions\/#primaryimage","url":"https:\/\/coefficientgiving.org\/wp-content\/uploads\/Calibration-curve-e1654482311518.png","contentUrl":"https:\/\/coefficientgiving.org\/wp-content\/uploads\/Calibration-curve-e1654482311518.png","width":1047,"height":495},{"@type":"BreadcrumbList","@id":"https:\/\/coefficientgiving.org\/research\/how-accurate-are-our-predictions\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https:\/\/coefficientgiving.org\/"},{"@type":"ListItem","position":2,"name":"How Accurate Are Our Predictions?"}]},{"@type":"WebSite","@id":"https:\/\/coefficientgiving.org\/#website","url":"https:\/\/coefficientgiving.org\/","name":"Coefficient Giving","description":"","publisher":{"@id":"https:\/\/coefficientgiving.org\/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/coefficientgiving.org\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"},{"@type":"Organization","@id":"https:\/\/coefficientgiving.org\/#organization","name":"Coefficient Giving","url":"https:\/\/coefficientgiving.org\/","logo":{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/coefficientgiving.org\/#\/schema\/logo\/image\/","url":"https:\/\/coefficientgiving.org\/wp-content\/uploads\/share-image.png","contentUrl":"https:\/\/coefficientgiving.org\/wp-content\/uploads\/share-image.png","width":1201,"height":631,"caption":"Coefficient Giving"},"image":{"@id":"https:\/\/coefficientgiving.org\/#\/schema\/logo\/image\/"}}]}</script>
+	<!-- / Yoast SEO Premium plugin. -->
+
+
+<meta name="gtm:publication_date" content="2022-06-16" />
+<meta name="gtm:author" content="Javier Prieto" />
+<meta name="gtm:content_type" content="Blog Posts" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://coefficientgiving.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcoefficientgiving.org%2Fresearch%2Fhow-accurate-are-our-predictions%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://coefficientgiving.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcoefficientgiving.org%2Fresearch%2Fhow-accurate-are-our-predictions%2F&#038;format=xml" />
+		<!-- This site uses the Google Analytics by MonsterInsights plugin v10.2.2 - Using Analytics tracking - https://www.monsterinsights.com/ -->
+							<script src="//www.googletagmanager.com/gtag/js?id=G-MV05WBQCSF"  data-cfasync="false" data-wpfc-render="false" type="text/javascript" async></script>
+			<script data-cfasync="false" data-wpfc-render="false" type="text/javascript">
+				var mi_version = '10.2.2';
+				var mi_track_user = true;
+				var mi_no_track_reason = '';
+								var MonsterInsightsDefaultLocations = {"page_location":"https:\/\/coefficientgiving.org\/research\/how-accurate-are-our-predictions\/"};
+								if ( typeof MonsterInsightsPrivacyGuardFilter === 'function' ) {
+					var MonsterInsightsLocations = (typeof MonsterInsightsExcludeQuery === 'object') ? MonsterInsightsPrivacyGuardFilter( MonsterInsightsExcludeQuery ) : MonsterInsightsPrivacyGuardFilter( MonsterInsightsDefaultLocations );
+				} else {
+					var MonsterInsightsLocations = (typeof MonsterInsightsExcludeQuery === 'object') ? MonsterInsightsExcludeQuery : MonsterInsightsDefaultLocations;
+				}
+
+								var disableStrs = [
+										'ga-disable-G-MV05WBQCSF',
+									];
+
+				/* Function to detect opted out users */
+				function __gtagTrackerIsOptedOut() {
+					for (var index = 0; index < disableStrs.length; index++) {
+						if (document.cookie.indexOf(disableStrs[index] + '=true') > -1) {
+							return true;
+						}
+					}
+
+					return false;
+				}
+
+				/* Disable tracking if the opt-out cookie exists. */
+				if (__gtagTrackerIsOptedOut()) {
+					for (var index = 0; index < disableStrs.length; index++) {
+						window[disableStrs[index]] = true;
+					}
+				}
+
+				/* Opt-out function */
+				function __gtagTrackerOptout() {
+					for (var index = 0; index < disableStrs.length; index++) {
+						document.cookie = disableStrs[index] + '=true; expires=Thu, 31 Dec 2099 23:59:59 UTC; path=/';
+						window[disableStrs[index]] = true;
+					}
+				}
+
+				if ('undefined' === typeof gaOptout) {
+					function gaOptout() {
+						__gtagTrackerOptout();
+					}
+				}
+								window.dataLayer = window.dataLayer || [];
+
+				window.MonsterInsightsDualTracker = {
+					helpers: {},
+					trackers: {},
+				};
+				if (mi_track_user) {
+					function __gtagDataLayer() {
+						dataLayer.push(arguments);
+					}
+
+					function __gtagTracker(type, name, parameters) {
+						if (!parameters) {
+							parameters = {};
+						}
+
+						if (parameters.send_to) {
+							__gtagDataLayer.apply(null, arguments);
+							return;
+						}
+
+						if (type === 'event') {
+														parameters.send_to = monsterinsights_frontend.v4_id;
+							var hookName = name;
+							if (typeof parameters['event_category'] !== 'undefined') {
+								hookName = parameters['event_category'] + ':' + name;
+							}
+
+							if (typeof MonsterInsightsDualTracker.trackers[hookName] !== 'undefined') {
+								MonsterInsightsDualTracker.trackers[hookName](parameters);
+							} else {
+								__gtagDataLayer('event', name, parameters);
+							}
+							
+						} else {
+							__gtagDataLayer.apply(null, arguments);
+						}
+					}
+
+					__gtagTracker('js', new Date());
+					__gtagTracker('set', {
+						'developer_id.dZGIzZG': true,
+											});
+					if ( MonsterInsightsLocations.page_location ) {
+						__gtagTracker('set', MonsterInsightsLocations);
+					}
+										__gtagTracker('config', 'G-MV05WBQCSF', {"forceSSL":"true","link_attribution":"true"} );
+										window.gtag = __gtagTracker;										(function () {
+						/* https://developers.google.com/analytics/devguides/collection/analyticsjs/ */
+						/* ga and __gaTracker compatibility shim. */
+						var noopfn = function () {
+							return null;
+						};
+						var newtracker = function () {
+							return new Tracker();
+						};
+						var Tracker = function () {
+							return null;
+						};
+						var p = Tracker.prototype;
+						p.get = noopfn;
+						p.set = noopfn;
+						p.send = function () {
+							var args = Array.prototype.slice.call(arguments);
+							args.unshift('send');
+							__gaTracker.apply(null, args);
+						};
+						var __gaTracker = function () {
+							var len = arguments.length;
+							if (len === 0) {
+								return;
+							}
+							var f = arguments[len - 1];
+							if (typeof f !== 'object' || f === null || typeof f.hitCallback !== 'function') {
+								if ('send' === arguments[0]) {
+									var hitConverted, hitObject = false, action;
+									if ('event' === arguments[1]) {
+										if ('undefined' !== typeof arguments[3]) {
+											hitObject = {
+												'eventAction': arguments[3],
+												'eventCategory': arguments[2],
+												'eventLabel': arguments[4],
+												'value': arguments[5] ? arguments[5] : 1,
+											}
+										}
+									}
+									if ('pageview' === arguments[1]) {
+										if ('undefined' !== typeof arguments[2]) {
+											hitObject = {
+												'eventAction': 'page_view',
+												'page_path': arguments[2],
+											}
+										}
+									}
+									if (typeof arguments[2] === 'object') {
+										hitObject = arguments[2];
+									}
+									if (typeof arguments[5] === 'object') {
+										Object.assign(hitObject, arguments[5]);
+									}
+									if ('undefined' !== typeof arguments[1].hitType) {
+										hitObject = arguments[1];
+										if ('pageview' === hitObject.hitType) {
+											hitObject.eventAction = 'page_view';
+										}
+									}
+									if (hitObject) {
+										action = 'timing' === arguments[1].hitType ? 'timing_complete' : hitObject.eventAction;
+										hitConverted = mapArgs(hitObject);
+										__gtagTracker('event', action, hitConverted);
+									}
+								}
+								return;
+							}
+
+							function mapArgs(args) {
+								var arg, hit = {};
+								var gaMap = {
+									'eventCategory': 'event_category',
+									'eventAction': 'event_action',
+									'eventLabel': 'event_label',
+									'eventValue': 'event_value',
+									'nonInteraction': 'non_interaction',
+									'timingCategory': 'event_category',
+									'timingVar': 'name',
+									'timingValue': 'value',
+									'timingLabel': 'event_label',
+									'page': 'page_path',
+									'location': 'page_location',
+									'title': 'page_title',
+									'referrer' : 'page_referrer',
+								};
+								for (arg in args) {
+																		if (!(!args.hasOwnProperty(arg) || !gaMap.hasOwnProperty(arg))) {
+										hit[gaMap[arg]] = args[arg];
+									} else {
+										hit[arg] = args[arg];
+									}
+								}
+								return hit;
+							}
+
+							try {
+								f.hitCallback();
+							} catch (ex) {
+							}
+						};
+						__gaTracker.create = newtracker;
+						__gaTracker.getByName = newtracker;
+						__gaTracker.getAll = function () {
+							return [];
+						};
+						__gaTracker.remove = noopfn;
+						__gaTracker.loaded = true;
+						window['__gaTracker'] = __gaTracker;
+					})();
+									} else {
+										console.log("");
+					(function () {
+						function __gtagTracker() {
+							return null;
+						}
+
+						window['__gtagTracker'] = __gtagTracker;
+						window['gtag'] = __gtagTracker;
+					})();
+									}
+			</script>
+							<!-- / Google Analytics by MonsterInsights -->
+		<style id='wp-img-auto-sizes-contain-inline-css' type='text/css'>
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<link rel='stylesheet' id='mci-footnotes-jquery-tooltips-pagelayout-none-css' href='https://coefficientgiving.org/wp-content/plugins/footnotes/css/footnotes-jqttbrpl0.min.css?ver=2.7.3' type='text/css' media='all' />
+<style id='wp-emoji-styles-inline-css' type='text/css'>
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<link rel='stylesheet' id='wp-block-library-css' href='https://coefficientgiving.org/wp-includes/css/dist/block-library/style.min.css?ver=6.9.9' type='text/css' media='all' />
+
+<style id='classic-theme-styles-inline-css' type='text/css'>
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+<style id='global-styles-inline-css' type='text/css'>
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<script type="text/javascript" src="https://coefficientgiving.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
+<script type="text/javascript" src="https://coefficientgiving.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js"></script>
+<script type="text/javascript" src="https://coefficientgiving.org/wp-content/plugins/footnotes/js/jquery.tools.min.js?ver=1.2.7.redacted.2" id="mci-footnotes-jquery-tools-js"></script>
+<script type="text/javascript" src="https://coefficientgiving.org/wp-content/plugins/google-analytics-premium/assets/js/frontend-gtag.min.js?ver=10.2.2" id="monsterinsights-frontend-script-js" async="async" data-wp-strategy="async"></script>
+<script data-cfasync="false" data-wpfc-render="false" type="text/javascript" id='monsterinsights-frontend-script-js-extra'>/* <![CDATA[ */
+var monsterinsights_frontend = {"js_events_tracking":"true","download_extensions":"doc,pdf,ppt,zip,xls,docx,pptx,xlsx","inbound_paths":"[{\"path\":\"\\\/go\\\/\",\"label\":\"affiliate\"},{\"path\":\"\\\/recommend\\\/\",\"label\":\"affiliate\"}]","home_url":"https:\/\/coefficientgiving.org","hash_tracking":"false","v4_id":"G-MV05WBQCSF"};/* ]]> */
+</script>
+<link rel="https://api.w.org/" href="https://coefficientgiving.org/wp-json/" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://coefficientgiving.org/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 6.9.9" />
+<link rel='shortlink' href='https://coefficientgiving.org/?p=8742' />
+
+<!-- Google Tag Manager for WordPress by gtm4wp.com -->
+<!-- GTM Container placement set to automatic -->
+<script data-cfasync="false" data-pagespeed-no-defer>
+	var dataLayer_content = {"pagePostType":"research","pagePostType2":"single-research","pagePostAuthor":"Naina Bajekal"};
+	dataLayer.push( dataLayer_content );
+</script>
+<script data-cfasync="false" data-pagespeed-no-defer>
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'//www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WHHNFJLD');
+</script>
+<!-- End Google Tag Manager for WordPress by gtm4wp.com --><link rel="icon" href="https://coefficientgiving.org/wp-content/uploads/favicon.png" sizes="32x32" />
+<link rel="icon" href="https://coefficientgiving.org/wp-content/uploads/favicon.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://coefficientgiving.org/wp-content/uploads/favicon.png" />
+<meta name="msapplication-TileImage" content="https://coefficientgiving.org/wp-content/uploads/favicon.png" />
+
+<style type="text/css" media="all">
+.footnotes_reference_container {margin-top: 24px !important; margin-bottom: 0px !important;}
+.footnote_container_prepare > p {border-bottom: 1px solid #aaaaaa !important;}
+.footnote_referrer_anchor, .footnote_item_anchor {bottom: 20vh;}
+.footnote_tooltip { font-size: 13.0px !important; color: #000000 !important; background-color: #ffffff !important; border-width: 1px !important; border-style: solid !important; border-color: #cccc99 !important; -webkit-box-shadow: 2px 2px 11px #666666; -moz-box-shadow: 2px 2px 11px #666666; box-shadow: 2px 2px 11px #666666; max-width: 450px !important;}
+
+.footnote_tooltip {
+  background-color: #f6f6f6 !important;
+  border: solid 1px #d7d7d7 !important;
+  box-shadow: 0px 4px 0px 0px rgba(0,0,0,0.10) !important;
+  font: 12px /1.375 "FK Grotesk Neue" !important;
+}
+
+</style>
+
+        
+
+
+  </head>
+
+  <svg style="display: none;">
+
+<defs>
+    <symbol id="logomark-full" viewbox="0 0 1125 134" fill="none">
+		<path d="M1115.53 56.2317C1115.53 71.3342 1103 80.3122 1087.34 80.3122C1083.03 80.3122 1078.85 79.6163 1075.23 78.2939C1072.8 80.3122 1071.2 82.4001 1071.2 85.3232C1071.2 89.9862 1075.37 91.7261 1081.64 92.3525L1100.64 94.0924C1114.7 95.4148 1124.86 99.1034 1124.86 110.587C1124.86 124.715 1110.38 133.832 1089.22 133.832C1069.87 133.832 1056.65 127.29 1056.65 115.667C1056.72 107.037 1065.21 102.792 1072.87 100.704C1066.12 98.6858 1062.15 94.9972 1062.15 88.8031C1062.15 83.0961 1066.6 79.6163 1071.96 76.902C1064.24 73.0046 1059.09 65.7665 1059.09 56.0229C1059.09 40.7116 1071.68 31.7336 1087.27 31.7336C1091.8 31.7336 1096.11 32.5688 1100.01 34.1695H1124.3V39.3892H1108.29C1112.75 43.5651 1115.53 49.272 1115.53 56.2317ZM1103.07 56.7885C1103.07 45.4442 1096.6 36.8142 1086.79 36.8142C1077.88 36.8142 1071.68 44.4698 1071.68 55.2573C1071.68 66.6016 1078.09 75.2317 1087.97 75.2317C1096.88 75.2317 1103.07 67.576 1103.07 56.7885ZM1068 114.624C1067.93 122.627 1075.93 128.612 1090.06 128.612C1104.26 128.612 1113.37 122.21 1113.37 113.788C1113.37 107.385 1108.22 105.437 1098.97 104.393L1080.38 102.166C1079.13 102.026 1077.88 101.818 1076.7 101.609C1072.17 104.532 1068 108.151 1068 114.624Z" fill="currentColor"/>
+		<path d="M1040.93 89.5686C1040.93 98.0595 1043.01 100.704 1051.99 101.609V104.323H1016.98V101.609C1026.38 100.704 1028.47 98.0595 1028.47 89.5686V55.6053C1028.47 45.305 1023.32 40.4332 1014.41 40.4332C1005.57 40.4332 999.794 45.7922 996.453 50.8727V89.5686C996.453 98.0595 998.541 100.704 1007.87 101.609V104.323H972.164V101.609C981.768 100.704 983.926 98.0595 983.926 89.5686V49.6896C983.926 42.0339 981.629 39.3197 972.86 39.5284V36.8838L994.922 31.7336L995.757 32.4991V46.2793C998.472 40.7116 1005.5 31.8032 1018.65 31.8032C1032.23 31.8032 1040.93 39.5284 1040.93 55.1182V89.5686Z" fill="currentColor"/>
+		<path d="M949.621 21.7116C944.401 21.7116 940.852 18.023 940.852 12.9424C940.852 7.86185 944.401 4.17322 949.621 4.17322C954.841 4.17322 958.39 7.86185 958.39 12.9424C958.39 18.023 954.841 21.7116 949.621 21.7116ZM956.859 89.5686C956.859 98.0595 958.947 100.704 967.925 101.609V104.323H932.57V101.609C942.174 100.704 944.332 98.0595 944.332 89.5686V49.6896C944.332 42.0339 942.035 39.3197 933.266 39.5285V36.8838L956.024 31.7336L956.859 32.4992V89.5686Z" fill="currentColor"/>
+		<path d="M886.616 33.4039V36.0486C879.239 36.9534 877.221 39.7373 880.631 48.1585L896.708 88.8727L913.063 48.1585C916.404 39.7373 914.455 36.9534 907.078 36.0486V33.4039H930.184V36.0486C925.034 36.9534 923.155 39.4589 920.093 47.1841L896.778 105.158H890.166L866.642 47.1841C863.58 39.4589 861.701 36.9534 856.481 36.0486V33.4039H886.616Z" fill="currentColor"/>
+		<path d="M838.896 21.7116C833.677 21.7116 830.127 18.023 830.127 12.9424C830.127 7.86185 833.677 4.17322 838.896 4.17322C844.116 4.17322 847.666 7.86185 847.666 12.9424C847.666 18.023 844.116 21.7116 838.896 21.7116ZM846.135 89.5686C846.135 98.0595 848.222 100.704 857.201 101.609V104.323H821.845V101.609C831.45 100.704 833.607 98.0595 833.607 89.5686V49.6896C833.607 42.0339 831.31 39.3197 822.541 39.5285V36.8838L845.299 31.7336L846.135 32.4992V89.5686Z" fill="currentColor"/>
+		<path d="M805.194 36.1182C800.74 18.371 789.535 7.72266 772.275 7.72266C750.909 7.72266 736.433 25.8875 736.433 52.6127C736.433 81.7738 752.579 100.495 773.876 100.495C783.967 100.495 791.623 96.3195 795.242 92.8397V72.4478C795.242 63.4002 791.693 60.5467 776.242 59.642V56.7885H817.026V59.4332C809.649 60.4075 807.839 63.0522 807.839 71.4734V95.206C803.037 98.9642 791.136 106.202 772.971 106.202C742.905 106.202 722.096 86.2976 722.096 54.2134C722.096 21.99 742.905 2.15491 772.762 2.15491C789.605 2.15491 801.227 8.55782 806.308 12.3161L808.535 36.1182H805.194Z" fill="currentColor"/>
+		<path d="M654.392 39.4588H641.586V36.4662C648.824 30.7592 655.993 24.9131 663.091 19.2061H666.014V34.1695H687.381V39.4588H666.014V87.4807C666.014 93.7445 669.355 97.2243 674.853 97.2243C679.864 97.2243 683.344 95.0668 686.406 91.7261L688.564 93.2573C685.919 98.9642 680.978 105.785 670.399 105.785C659.403 105.785 653.209 98.8946 653.417 86.924L654.392 39.4588Z" fill="currentColor"/>
+		<path d="M630.01 89.5686C630.01 98.0595 632.098 100.704 641.076 101.609V104.323H606.069V101.609C615.465 100.704 617.552 98.0595 617.552 89.5686V55.6053C617.552 45.305 612.402 40.4332 603.494 40.4332C594.655 40.4332 588.879 45.7922 585.538 50.8727V89.5686C585.538 98.0595 587.626 100.704 596.952 101.609V104.323H561.249V101.609C570.853 100.704 573.01 98.0595 573.01 89.5686V49.6896C573.01 42.0339 570.714 39.3197 561.945 39.5284V36.8838L584.007 31.7336L584.842 32.4991V46.2793C587.556 40.7116 594.586 31.8032 607.739 31.8032C621.311 31.8032 630.01 39.5284 630.01 55.1182V89.5686Z" fill="currentColor"/>
+		<path d="M553.992 63.8874H504.648C504.996 85.3928 514.739 95.4844 528.102 95.4844C539.168 95.4844 546.684 89.4294 550.582 80.0339L553.435 80.9386C551.347 91.7957 544.04 105.993 525.318 105.993C506.04 105.993 492.956 92.4221 492.956 68.8983C492.956 45.305 506.04 31.7336 525.179 31.7336C544.179 31.7336 553.992 44.5394 553.992 61.3819V63.8874ZM524.692 37.1621C513.487 37.1621 505.97 44.5394 504.787 58.7372H541.952C541.673 45.8618 536.384 37.1621 524.692 37.1621Z" fill="currentColor"/>
+		<path d="M468.255 21.7116C463.035 21.7116 459.486 18.023 459.486 12.9424C459.486 7.86185 463.035 4.17322 468.255 4.17322C473.475 4.17322 477.024 7.86185 477.024 12.9424C477.024 18.023 473.475 21.7116 468.255 21.7116ZM475.493 89.5686C475.493 98.0595 477.581 100.704 486.559 101.609V104.323H451.204V101.609C460.808 100.704 462.965 98.0595 462.965 89.5686V49.6896C462.965 42.0339 460.669 39.3197 451.9 39.5285V36.8838L474.658 31.7336L475.493 32.4992V89.5686Z" fill="currentColor"/>
+		<path d="M383.862 68.8983C383.862 45.305 397.364 31.7336 417.826 31.7336C434.25 31.7336 444.133 41.1988 444.133 51.0119C444.133 55.1877 441.906 57.7628 437.939 57.7628C433.902 57.7628 431.745 55.0486 431.049 49.968C429.587 40.9204 424.716 37.2317 416.99 37.2317C404.115 37.2317 395.833 48.7152 395.833 66.0449C395.833 84.4185 405.437 95.9715 419.566 95.9715C432.511 95.9715 438.844 88.3159 441.628 80.521L444.412 81.217C442.741 92.0741 435.921 105.993 416.99 105.993C397.364 105.993 383.862 92.4221 383.862 68.8983Z" fill="currentColor"/>
+		<path d="M271.509 89.6382C271.509 98.0595 273.945 100.704 284.315 101.609V104.323H247.219V101.609C256.824 100.704 259.051 98.0595 259.051 89.6382V39.4589H244.436V34.1695H259.051V30.8288C259.051 11.2025 270.604 1.80692 285.567 1.80692C294.754 1.80692 301.644 6.53951 301.644 11.4809C301.644 14.4736 299.904 16.6311 296.564 16.5615C293.223 16.5615 291.274 14.3344 289.534 11.4809C287.934 9.18419 285.985 7.37468 282.435 7.37468C274.849 7.37468 271.509 13.1512 271.509 24.7739V34.1695H306.446V30.968C306.446 10.4369 320.644 0.345383 340.27 0.345383C354.607 0.345383 365.813 6.53951 365.813 14.8911C365.813 18.8582 363.446 21.642 359.27 21.642C354.538 21.5724 352.589 18.6494 350.78 14.7519C348.065 9.045 344.238 5.91314 336.721 5.91314C325.446 5.91314 318.974 13.012 318.974 27.2098V34.1695H366.369V89.6382C366.369 98.0595 368.457 100.704 377.366 101.609V104.323H342.15V101.609C351.684 100.704 353.912 98.0595 353.912 89.6382V39.4589H318.974V89.6382C318.974 98.0595 321.34 100.704 331.78 101.609V104.323H294.685V101.609C304.289 100.704 306.446 98.0595 306.446 89.6382V39.4589H271.509V89.6382Z" fill="currentColor"/>
+		<path d="M239.159 63.8874H189.814C190.162 85.3928 199.906 95.4844 213.269 95.4844C224.334 95.4844 231.851 89.4294 235.748 80.0339L238.602 80.9386C236.514 91.7957 229.206 105.993 210.485 105.993C191.206 105.993 178.122 92.4221 178.122 68.8983C178.122 45.305 191.206 31.7336 210.345 31.7336C229.345 31.7336 239.159 44.5394 239.159 61.3819V63.8874ZM209.858 37.1621C198.653 37.1621 191.137 44.5394 189.954 58.7372H227.118C226.84 45.8618 221.551 37.1621 209.858 37.1621Z" fill="currentColor"/>
+		<path d="M168.936 68.8983C168.936 92.7701 153.347 105.993 133.581 105.993C113.816 105.993 98.1562 92.7701 98.1562 68.8983C98.1562 44.957 113.816 31.7336 133.581 31.7336C153.347 31.7336 168.936 44.957 168.936 68.8983ZM155.295 70.3599C155.295 50.316 146.178 37.1621 132.746 37.1621C120.427 37.1621 111.797 49.5504 111.797 67.3672C111.797 87.4111 120.914 100.565 134.347 100.565C146.735 100.565 155.295 88.1767 155.295 70.3599Z" fill="currentColor"/>
+		<path d="M83.7038 71.2646H87.0444L84.6085 96.3195C80.2935 99.9386 68.8796 106.202 51.202 106.202C21.0665 106.202 0.32666 86.2976 0.32666 54.2134C0.32666 21.99 21.0665 2.15491 51.202 2.15491C68.3925 2.15491 79.8759 8.55782 84.7477 12.1073L86.8356 36.3966H83.5646C78.6232 18.371 67.8357 7.72266 50.506 7.72266C29.1398 7.72266 14.6636 25.8875 14.6636 52.6127C14.6636 81.7738 30.8101 100.635 52.1068 100.635C68.3228 100.635 78.832 90.4734 83.7038 71.2646Z" fill="currentColor"/>
+  </symbol>
+
+    <symbol id="logomark-short" viewbox="0 0 990 153" fill="none" >
+    <path d="M130.319 102H135.119L131.619 138C125.419 143.2 109.019 152.2 83.619 152.2C40.319 152.2 10.519 123.6 10.519 77.5C10.519 31.2 40.319 2.69999 83.619 2.69999C108.319 2.69999 124.819 11.9 131.819 17L134.819 51.9H130.119C123.019 26 107.519 10.7 82.619 10.7C51.919 10.7 31.119 36.8 31.119 75.2C31.119 117.1 54.319 144.2 84.919 144.2C108.219 144.2 123.319 129.6 130.319 102ZM248.785 98.6C248.785 132.9 226.385 151.9 197.985 151.9C169.585 151.9 147.085 132.9 147.085 98.6C147.085 64.2 169.585 45.2 197.985 45.2C226.385 45.2 248.785 64.2 248.785 98.6ZM229.185 100.7C229.185 71.9 216.085 53 196.785 53C179.085 53 166.685 70.8 166.685 96.4C166.685 125.2 179.785 144.1 199.085 144.1C216.885 144.1 229.185 126.3 229.185 100.7ZM345.683 91.4H274.783C275.283 122.3 289.283 136.8 308.483 136.8C324.383 136.8 335.183 128.1 340.783 114.6L344.883 115.9C341.883 131.5 331.383 151.9 304.483 151.9C276.783 151.9 257.983 132.4 257.983 98.6C257.983 64.7 276.783 45.2 304.283 45.2C331.583 45.2 345.683 63.6 345.683 87.8V91.4ZM303.583 53C287.483 53 276.683 63.6 274.983 84H328.383C327.983 65.5 320.383 53 303.583 53ZM390.166 128.4C390.166 140.5 393.666 144.3 408.566 145.6V149.5H355.266V145.6C369.066 144.3 372.266 140.5 372.266 128.4V56.3H351.266V48.7H372.266V43.9C372.266 15.7 388.866 2.2 410.366 2.2C423.566 2.2 433.466 8.99999 433.466 16.1C433.466 20.4 430.966 23.5 426.166 23.4C421.366 23.4 418.566 20.2 416.066 16.1C413.766 12.8 410.966 10.2 405.866 10.2C394.966 10.2 390.166 18.5 390.166 35.2V48.7H440.366V44.1C440.366 14.6 460.766 0.0999923 488.966 0.0999923C509.566 0.0999923 525.666 8.99999 525.666 21C525.666 26.7 522.266 30.7 516.266 30.7C509.466 30.6 506.666 26.4 504.066 20.8C500.166 12.6 494.666 8.1 483.866 8.1C467.666 8.1 458.366 18.3 458.366 38.7V48.7H526.466V128.4C526.466 140.5 529.466 144.3 542.266 145.6V149.5H491.666V145.6C505.366 144.3 508.566 140.5 508.566 128.4V56.3H458.366V128.4C458.366 140.5 461.766 144.3 476.766 145.6V149.5H423.466V145.6C437.266 144.3 440.366 140.5 440.366 128.4V56.3H390.166V128.4ZM549.6 98.6C549.6 64.7 569 45.2 598.4 45.2C622 45.2 636.2 58.8 636.2 72.9C636.2 78.9 633 82.6 627.3 82.6C621.5 82.6 618.4 78.7 617.4 71.4C615.3 58.4 608.3 53.1 597.2 53.1C578.7 53.1 566.8 69.6 566.8 94.5C566.8 120.9 580.6 137.5 600.9 137.5C619.5 137.5 628.6 126.5 632.6 115.3L636.6 116.3C634.2 131.9 624.4 151.9 597.2 151.9C569 151.9 549.6 132.4 549.6 98.6ZM668.86 30.8C661.36 30.8 656.26 25.5 656.26 18.2C656.26 10.9 661.36 5.6 668.86 5.6C676.36 5.6 681.46 10.9 681.46 18.2C681.46 25.5 676.36 30.8 668.86 30.8ZM679.26 128.3C679.26 140.5 682.26 144.3 695.16 145.6V149.5H644.36V145.6C658.16 144.3 661.26 140.5 661.26 128.3V71C661.26 60 657.96 56.1 645.36 56.4V52.6L678.06 45.2L679.26 46.3V128.3ZM790.05 91.4H719.15C719.65 122.3 733.65 136.8 752.85 136.8C768.75 136.8 779.55 128.1 785.15 114.6L789.25 115.9C786.25 131.5 775.75 151.9 748.85 151.9C721.15 151.9 702.35 132.4 702.35 98.6C702.35 64.7 721.15 45.2 748.65 45.2C775.95 45.2 790.05 63.6 790.05 87.8V91.4ZM747.95 53C731.85 53 721.05 63.6 719.35 84H772.75C772.35 65.5 764.75 53 747.95 53ZM897.277 128.3C897.277 140.5 900.277 144.3 913.177 145.6V149.5H862.877V145.6C876.377 144.3 879.377 140.5 879.377 128.3V79.5C879.377 64.7 871.977 57.7 859.177 57.7C846.477 57.7 838.177 65.4 833.377 72.7V128.3C833.377 140.5 836.377 144.3 849.777 145.6V149.5H798.477V145.6C812.277 144.3 815.377 140.5 815.377 128.3V71C815.377 60 812.077 56.1 799.477 56.4V52.6L831.177 45.2L832.377 46.3V66.1C836.277 58.1 846.377 45.3 865.277 45.3C884.777 45.3 897.277 56.4 897.277 78.8V128.3ZM930.31 56.3H911.91V52C922.31 43.8 932.61 35.4 942.81 27.2H947.01V48.7H977.71V56.3H947.01V125.3C947.01 134.3 951.81 139.3 959.71 139.3C966.91 139.3 971.91 136.2 976.31 131.4L979.41 133.6C975.61 141.8 968.51 151.6 953.31 151.6C937.51 151.6 928.61 141.7 928.91 124.5L930.31 56.3Z" fill="currentColor"/>
+  </symbol>
+
+</defs>
+</svg>
+
+  <body class="research">
+    <a class="not-focus:sr-only absolute top-4 left-4 bg-black text-white
+    fs-sans-md py-4 px-6 z-9999" href="#content">Skip to Content</a>
+
+    
+<header
+			class="site-header sticky top-0 min-[600px]:top-[var(--wp-admin-bar-height,0px)] max-w-main mx-auto px-1 pt-1 lg:pt-2 lg:px-2 z-50 motion-reduce:transition-[color,background-color,border-color] transition-[color,background-color,border-color,transform] duration-300" x-data="{
+				menuOpen: false,
+				init() {
+					const mediaQuery = window.matchMedia('(min-width: 64rem)');
+					mediaQuery.onchange = (e) => {
+						$dispatch('resize');
+						if (e.matches && this.menuOpen) {
+							this.menuOpen = false;
+						}
+					};
+
+					// Use RAF for performant scroll updates
+					const updateScroll = () => {
+						document.documentElement.style.setProperty('--scroll-y', `${window.scrollY}px`);
+						document.documentElement.toggleAttribute('data-scrolled', window.scrollY > 40);
+					};
+					updateScroll();
+					let ticking = false;
+					window.addEventListener('scroll', () => {
+						if (!ticking) {
+							window.requestAnimationFrame(() => {
+								updateScroll();
+								ticking = false;
+							});
+							ticking = true;
+						}
+					}, { passive: true });
+				}
+			}" x-init="init">
+
+
+  <div
+    class="
+      top-[4px] min-[600px]:max-[1023px]:top-[calc(4px+var(--wp-admin-bar-height,0px))] lg:top-[calc(8px+var(--wp-admin-bar-height,0px))]
+      max-w-main
+      z-50">
+
+    <div data-header-bg class="
+		  bottom-0 -top-1 lg:-top-2 -z-1
+		  absolute
+      max-main:inset-x-0 main:inset-x-2
+		  bg-background
+		  bg-[image:var(--gradient)]
+		  bg-[length:100%_50vh]
+		  bg-no-repeat
+		  pointer-events-none
+		  [background-position-y:calc(-1*var(--scroll-y,0px))]"></div>
+
+    <div class="h-[50px] lg:h-[60px] flex items-center justify-between border-1 border-lightborder">
+      <div class="px-4 pt-1">
+          <a href="https://coefficientgiving.org" class="block text-foreground" aria-label="Home">
+            <span class="sr-only">Coefficient Giving</span>
+            <svg class="block aspect-[1125/136] w-[185px] lg:w-[245px]" aria-hidden="true">
+              <use href="#logomark-full"/>
+            </svg>
+          </a>
+      </div>
+
+      <div class="flex flex-nowrap h-full">
+        	<nav aria-label="Primary" class="primary-navigation hidden lg:block h-full">
+		<ul class="flex h-full"> 				
+				<li
+          class="cursor-pointer relative group px-3.75 flex items-center "            x-id="['dropdown']"
+          x-data="{ open: false }"
+          @mouseenter="open = true"
+          @mouseleave="open = false"
+          @focusout.window="if (!$el.contains($event.relatedTarget)) open = false"
+          data-state="closed"
+          :data-state="open ? 'open' : 'closed'"
+        >
+					<a href="https://coefficientgiving.org/funds/" class="relative flex h-full text-sans-sm text-foreground after:transition-transform after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-full after:h-[3px] after:bg-current after:scale-y-0 after:origin-bottom group-data-[state=open]:after:scale-y-100 ">
+            <span class="self-center">Funds</span>
+          </a>
+
+					            <button
+              class="peer transition-transform absolute left-0 rotate-0 aria-expanded:rotate-180 origin-center"
+              aria-haspopup="true"
+              :aria-expanded="open"
+              :aria-controls="$id('dropdown')"
+              @click="open = !open"
+            >
+              <span class="sr-only">Expand menu for Funds</span>
+
+              <svg width="10" height="9" viewBox="0 0 10 9" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+                <path d="M0.65625 2.32031L4.89889 6.56295L9.14153 2.32031" class="stroke-foreground"/>
+              </svg>
+            </button>
+
+						<ul :id="$id('dropdown')" class="absolute hidden group-data-[state=open]:flex group-data-[state=open]:top-full group-data-[state=open]:left-auto bg-background p-[20px] z-50 flex-col gap-y-2 border-1 border-lightborder"> 															<li class="relative group ">
+									<a href="https://coefficientgiving.org/funds/abundance-and-growth/" class="block hocus:underline text-foreground text-sans-sm whitespace-nowrap ">Abundance &#038; Growth</a>
+								</li>
+															<li class="relative group ">
+									<a href="https://coefficientgiving.org/funds/air-quality/" class="block hocus:underline text-foreground text-sans-sm whitespace-nowrap ">Air Quality</a>
+								</li>
+															<li class="relative group ">
+									<a href="https://coefficientgiving.org/funds/biosecurity-pandemic-preparedness/" class="block hocus:underline text-foreground text-sans-sm whitespace-nowrap ">Biosecurity &#038; Pandemic Preparedness</a>
+								</li>
+															<li class="relative group ">
+									<a href="https://coefficientgiving.org/funds/effective-giving-and-careers/" class="block hocus:underline text-foreground text-sans-sm whitespace-nowrap ">Effective Giving &#038; Careers</a>
+								</li>
+															<li class="relative group ">
+									<a href="https://coefficientgiving.org/funds/farm-animal-welfare/" class="block hocus:underline text-foreground text-sans-sm whitespace-nowrap ">Farm Animal Welfare</a>
+								</li>
+															<li class="relative group ">
+									<a href="https://coefficientgiving.org/funds/forecasting/" class="block hocus:underline text-foreground text-sans-sm whitespace-nowrap ">Forecasting</a>
+								</li>
+															<li class="relative group ">
+									<a href="https://coefficientgiving.org/funds/global-aid-policy/" class="block hocus:underline text-foreground text-sans-sm whitespace-nowrap ">Global Aid Policy</a>
+								</li>
+															<li class="relative group ">
+									<a href="https://coefficientgiving.org/funds/global-catastrophic-risks-opportunities/" class="block hocus:underline text-foreground text-sans-sm whitespace-nowrap ">Global Catastrophic Risks Opportunities</a>
+								</li>
+															<li class="relative group ">
+									<a href="https://coefficientgiving.org/funds/global-growth/" class="block hocus:underline text-foreground text-sans-sm whitespace-nowrap ">Global Growth</a>
+								</li>
+															<li class="relative group ">
+									<a href="https://coefficientgiving.org/funds/global-health-wellbeing-opportunities/" class="block hocus:underline text-foreground text-sans-sm whitespace-nowrap ">Global Health &#038; Wellbeing Opportunities</a>
+								</li>
+															<li class="relative group ">
+									<a href="https://coefficientgiving.org/funds/health-aid-transition/" class="block hocus:underline text-foreground text-sans-sm whitespace-nowrap ">Health Aid Transition</a>
+								</li>
+															<li class="relative group ">
+									<a href="https://coefficientgiving.org/funds/lead-exposure-action-fund/" class="block hocus:underline text-foreground text-sans-sm whitespace-nowrap ">Lead Exposure Action Fund</a>
+								</li>
+															<li class="relative group ">
+									<a href="https://coefficientgiving.org/funds/navigating-transformative-ai/" class="block hocus:underline text-foreground text-sans-sm whitespace-nowrap ">Navigating Transformative AI</a>
+								</li>
+															<li class="relative group ">
+									<a href="https://coefficientgiving.org/funds/science-and-global-health-rd/" class="block hocus:underline text-foreground text-sans-sm whitespace-nowrap ">Science and Global Health R&#038;D</a>
+								</li>
+															<li class="relative group ">
+									<a href="https://coefficientgiving.org/funds/strep-a-vaccine-fund/" class="block hocus:underline text-foreground text-sans-sm whitespace-nowrap ">Strep A Vaccine Fund</a>
+								</li>
+													</ul>
+									</li>
+							
+				<li
+          class="cursor-pointer relative group px-3.75 flex items-center "            x-id="['dropdown']"
+          x-data="{ open: false }"
+          @mouseenter="open = true"
+          @mouseleave="open = false"
+          @focusout.window="if (!$el.contains($event.relatedTarget)) open = false"
+          data-state="closed"
+          :data-state="open ? 'open' : 'closed'"
+        >
+					<a href="/research-and-news" class="relative flex h-full text-sans-sm text-foreground after:transition-transform after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-full after:h-[3px] after:bg-current after:scale-y-0 after:origin-bottom group-data-[state=open]:after:scale-y-100 ">
+            <span class="self-center">Research & News</span>
+          </a>
+
+									</li>
+							
+				<li
+          class="cursor-pointer relative group px-3.75 flex items-center "            x-id="['dropdown']"
+          x-data="{ open: false }"
+          @mouseenter="open = true"
+          @mouseleave="open = false"
+          @focusout.window="if (!$el.contains($event.relatedTarget)) open = false"
+          data-state="closed"
+          :data-state="open ? 'open' : 'closed'"
+        >
+					<a href="https://coefficientgiving.org/our-approach/" class="relative flex h-full text-sans-sm text-foreground after:transition-transform after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-full after:h-[3px] after:bg-current after:scale-y-0 after:origin-bottom group-data-[state=open]:after:scale-y-100 ">
+            <span class="self-center">Our Approach</span>
+          </a>
+
+									</li>
+							
+				<li
+          class="cursor-pointer relative group px-3.75 flex items-center "            x-id="['dropdown']"
+          x-data="{ open: false }"
+          @mouseenter="open = true"
+          @mouseleave="open = false"
+          @focusout.window="if (!$el.contains($event.relatedTarget)) open = false"
+          data-state="closed"
+          :data-state="open ? 'open' : 'closed'"
+        >
+					<a href="https://coefficientgiving.org/about-us/" class="relative flex h-full text-sans-sm text-foreground after:transition-transform after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-full after:h-[3px] after:bg-current after:scale-y-0 after:origin-bottom group-data-[state=open]:after:scale-y-100 ">
+            <span class="self-center">About Us</span>
+          </a>
+
+									</li>
+					</ul>
+	</nav>
+        <template x-teleport="body">
+<div style="top: var(--wp-admin-bar-height, 0px); height: calc(100vh - var(--wp-admin-bar-height, 0px))" data-theme="blue-dark" class="absolute top-0 left-0 w-full z-70 bg-background h-[100vh] lg:hidden pb-24" aria-label=" Menu" aria-modal=" true" role=" dialog" x-show=" menuOpen" @keydown.escape=" menuOpen = false" x-trap.noscroll=" menuOpen" x-transition.opacity.duration.300ms>
+
+		<div class="mx-1 mt-1 flex items-center justify-between border-1 border-white-200 relative h-[50px] lg:h-[60px]">
+			<div class="site-branding px-[20px] pt-1">
+
+        <a href="https://coefficientgiving.org" class="block text-foreground" aria-label="Home">
+          <span class="sr-only">Coefficient Giving</span>
+          <svg class="block aspect-[1125/136] w-[185px] lg:w-[245px]" aria-hidden="true">
+            <use href="#logomark-full"/>
+          </svg>
+        </a>
+
+      </div>
+			<div class="flex flex-nowrap h-full">
+				<button class="search inline-flex border-l-1 border-white-200 w-[50px] lg:w-[60px] ml-[15px] h-full">
+					<img class="m-auto" src="https://coefficientgiving.org/wp-content/themes/coefficient-giving/public/assets/search-white.svg" alt="">
+				</button>
+				<button x-on:click="menuOpen = ! menuOpen" class="transition inline-flex border-l-1 border-white-200 w-[50px] h-full bg-foreground">
+					<img class="m-auto" src="https://coefficientgiving.org/wp-content/themes/coefficient-giving/public/assets/close.svg" alt="close">
+				</button>
+			</div>
+		</div>
+		<div class="mx-auto px-1 pb-1 h-full overflow-scroll flex flex-col" x-trap="false">
+			<div>
+				<div class="border-x-1 border-b-1 border-white-200 w-full h-[120px] p-4">
+					<h2 class="text-foreground text-sans-sm">Coefficient is a philanthropic funder and advisor.</h2>
+				</div>
+				<div class="border-x-1 border-white-200 w-full">
+											<ul class="[&>*+*]:border-t-1 [&>*+*]:border-white-200 border-white-200 border-b-1">
+																	<li class="text-foreground flex items-center flex-row flex-wrap"
+											x-data="{ open: false, toggle() { this.open = ! this.open } }">
+										<a href="https://coefficientgiving.org/funds/" class="block px-4 py-5 w-1/2">
+											Funds
+										</a>
+																					<button x-on:click="toggle()" class="h-[60px] w-1/2 flex justify-end items-center" >
+												<img class="block mr-3 transition origin-center size-[10px]" :class="open ? 'rotate-180' : 'rotate-0'" src="https://coefficientgiving.org/wp-content/themes/coefficient-giving/public/assets/chevron-white.svg" alt="more">
+											</button>
+                      <ul class="w-full pb-8" x-show="open" x-collapse.duration.300ms>
+																									<li class="p-0 m-0 text-sans-md leading-tight text-foreground block">
+														<a href="https://coefficientgiving.org/funds/abundance-and-growth/" class="block px-4 py-1.5">Abundance &#038; Growth</a>
+													</li>
+																									<li class="p-0 m-0 text-sans-md leading-tight text-foreground block">
+														<a href="https://coefficientgiving.org/funds/air-quality/" class="block px-4 py-1.5">Air Quality</a>
+													</li>
+																									<li class="p-0 m-0 text-sans-md leading-tight text-foreground block">
+														<a href="https://coefficientgiving.org/funds/biosecurity-pandemic-preparedness/" class="block px-4 py-1.5">Biosecurity &#038; Pandemic Preparedness</a>
+													</li>
+																									<li class="p-0 m-0 text-sans-md leading-tight text-foreground block">
+														<a href="https://coefficientgiving.org/funds/effective-giving-and-careers/" class="block px-4 py-1.5">Effective Giving &#038; Careers</a>
+													</li>
+																									<li class="p-0 m-0 text-sans-md leading-tight text-foreground block">
+														<a href="https://coefficientgiving.org/funds/farm-animal-welfare/" class="block px-4 py-1.5">Farm Animal Welfare</a>
+													</li>
+																									<li class="p-0 m-0 text-sans-md leading-tight text-foreground block">
+														<a href="https://coefficientgiving.org/funds/forecasting/" class="block px-4 py-1.5">Forecasting</a>
+													</li>
+																									<li class="p-0 m-0 text-sans-md leading-tight text-foreground block">
+														<a href="https://coefficientgiving.org/funds/global-aid-policy/" class="block px-4 py-1.5">Global Aid Policy</a>
+													</li>
+																									<li class="p-0 m-0 text-sans-md leading-tight text-foreground block">
+														<a href="https://coefficientgiving.org/funds/global-catastrophic-risks-opportunities/" class="block px-4 py-1.5">Global Catastrophic Risks Opportunities</a>
+													</li>
+																									<li class="p-0 m-0 text-sans-md leading-tight text-foreground block">
+														<a href="https://coefficientgiving.org/funds/global-growth/" class="block px-4 py-1.5">Global Growth</a>
+													</li>
+																									<li class="p-0 m-0 text-sans-md leading-tight text-foreground block">
+														<a href="https://coefficientgiving.org/funds/global-health-wellbeing-opportunities/" class="block px-4 py-1.5">Global Health &#038; Wellbeing Opportunities</a>
+													</li>
+																									<li class="p-0 m-0 text-sans-md leading-tight text-foreground block">
+														<a href="https://coefficientgiving.org/funds/health-aid-transition/" class="block px-4 py-1.5">Health Aid Transition</a>
+													</li>
+																									<li class="p-0 m-0 text-sans-md leading-tight text-foreground block">
+														<a href="https://coefficientgiving.org/funds/lead-exposure-action-fund/" class="block px-4 py-1.5">Lead Exposure Action Fund</a>
+													</li>
+																									<li class="p-0 m-0 text-sans-md leading-tight text-foreground block">
+														<a href="https://coefficientgiving.org/funds/navigating-transformative-ai/" class="block px-4 py-1.5">Navigating Transformative AI</a>
+													</li>
+																									<li class="p-0 m-0 text-sans-md leading-tight text-foreground block">
+														<a href="https://coefficientgiving.org/funds/science-and-global-health-rd/" class="block px-4 py-1.5">Science and Global Health R&#038;D</a>
+													</li>
+																									<li class="p-0 m-0 text-sans-md leading-tight text-foreground block">
+														<a href="https://coefficientgiving.org/funds/strep-a-vaccine-fund/" class="block px-4 py-1.5">Strep A Vaccine Fund</a>
+													</li>
+																							</ul>
+																			</li>
+																	<li class="text-foreground flex items-center flex-row flex-wrap"
+											x-data="{ open: false, toggle() { this.open = ! this.open } }">
+										<a href="/research-and-news" class="block px-4 py-5 w-1/2">
+											Research & News
+										</a>
+																			</li>
+																	<li class="text-foreground flex items-center flex-row flex-wrap"
+											x-data="{ open: false, toggle() { this.open = ! this.open } }">
+										<a href="https://coefficientgiving.org/our-approach/" class="block px-4 py-5 w-1/2">
+											Our Approach
+										</a>
+																			</li>
+																	<li class="text-foreground flex items-center flex-row flex-wrap"
+											x-data="{ open: false, toggle() { this.open = ! this.open } }">
+										<a href="https://coefficientgiving.org/about-us/" class="block px-4 py-5 w-1/2">
+											About Us
+										</a>
+																			</li>
+														</ul>
+									</div>
+			</div>
+			<div class="border-x-1 border-b-1 border-white-200 flex flex-col px-[15px] py-[20px] justify-end shrink-0 grow-1 mb-[3.5rem]">
+									<div class="flex text-foreground py-3 mb-7 border-t-1 border-white-200 mt-20">
+						<h3 class="text-sans-md flex-1/2">Follow us</h3>
+						<ul class="[&>*+*]:mt-4 flex-1/2 self-start">
+															<li class="text-sans-sm"><a href="https://x.com/coeff_giving" target="_blank" rel="noopener noreferrer">X (Twitter)</a></li>
+															<li class="text-sans-sm"><a href="https://www.linkedin.com/company/coefficient-giving/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+															<li class="text-sans-sm"><a href="https://coefficientgiving.substack.com/" target="_blank" rel="noopener noreferrer">Substack</a></li>
+													</ul>
+					</div>
+								<h3 class="text-serif-md text-foreground mb-3">Sign up for occasional news and announcements.</h3>
+        <form action="https://openphilanthropy.us12.list-manage.com/subscribe/post?u=5f851555ed522f52a8cc7157f&id=204e32798b&f_id=006c0ee9f0" method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate px-5 py-3.5 rounded-[50px] outline outline-white-200 outline-offset-[-0.50px] focus-within:outline-2 focus-within:outline-blue-500 inline-flex justify-between items-center gap-2.5 text-gray-mid w-auto lg:w-full text-sans-sm" target="_self" novalidate="">
+          <input type="email" name="EMAIL" class="w-full outline-0 text-foreground  placeholder:text-foreground placeholder:opacity-30 " id="mce-EMAIL" required="" value="" placeholder="Email">
+          <button name="subscribe" id="mc-embedded-subscribe" class="justify-self-end text-foreground cursor-pointer hover:text-foreground hover:decoration-foreground decoration-1 underline-offset-2 hover:underline">Subscribe</button>
+				</form>
+			</div>
+		</div>
+	</div>
+</template>
+        <a href="/search/" class="search inline-flex border-l-1 border-lightborder text-foreground w-[50px] lg:w-[60px] ml-[15px] h-full" aria-label="Site Search">
+          <svg class="m-auto size-1/4" viewBox="0 0 21 20" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M16.478 13.675c2.273-3.305 1.94-7.862-.998-10.801-3.314-3.314-8.687-3.314-12 0-3.314 3.314-3.314 8.686 0 12 3.207 3.208 8.345 3.31 11.676.308l4.429 4.429 1.414-1.414-4.521-4.522zm-2.413-9.387c2.533 2.533 2.533 6.64 0 9.172-2.532 2.533-6.639 2.533-9.171 0-2.533-2.533-2.533-6.64 0-9.172 2.532-2.533 6.639-2.533 9.171 0z" fill="currentColor" />
+          </svg>
+        </a>
+
+        <button x-on:click="menuOpen = ! menuOpen" class="transition inline-flex text-foreground border-l-1 border-lightborder w-[50px] h-full lg:hidden" :class="menuOpen && 'bg-background' ">
+          <svg x-show="! menuOpen" class="m-auto" width="50" height="45" viewBox="0 0 50 45" fill="none" xmlns="http://www.w3.org/2000/svg" x-transition.opacity.duration.150ms>
+            <line x1="16.5156" y1="17.5" x2="31.5156" y2="17.5" stroke="currentColor"/>
+            <line x1="16.5156" y1="22.5" x2="31.5156" y2="22.5" stroke="currentColor"/>
+            <line x1="16.5156" y1="27.5" x2="24.5156" y2="27.5" stroke="currentColor"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+	</div>
+</header>
+
+
+
+<nav
+  class="relative max-w-main mx-auto px-1 lg:px-2 "
+    aria-label="Breadcrumbs"
+>
+  <div class="border-x-1 border-lightborder ">
+    <div class="py-4 px-4 flex lg:items-center justify-between">
+        <ul class="flex flex-nowrap gap-1 items-start ">
+          <li class="text-sans-sm text-foreground ">
+                                    <a class="inline-block mt-1.5 lg:mt-0 font-bold subtle-link" href="/research-and-news">Research</a>
+                                      <span class="text-border lg:inline hidden"> / </span>
+              </li>
+          <li class="text-sans-sm text-foreground lg:inline hidden">
+                                    <span class="mt-1.5 lg:mt-0 inline-block">Blog Posts</span>
+                                  </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+    <main class="max-w-main mx-auto px-1 lg:px-2" id="content">
+      
+      <div class="border-x-1 border-lightborder">
+          
+<section class="px-4 border-b-1 border-lightborder text-gray pt-18 pb-24">
+
+    <div class="max-w-3xl mx-auto text-center">
+        <div class="">
+            <div class="[&>*+*]:mt-5">
+                                    <span class="text-sans-sm">June 16, 2022</span>
+                                                    <h1 class="text-serif-2xl">How Accurate Are Our Predictions?</h1>
+                                            </div>
+            <div class="flex items-center gap-2.5 mt-7 flex-col">
+                                                                                                                    <div class="flex-1">
+                <p class="text-sans-sm text-gray-mid">By
+                                            Javier Prieto
+                                    </p>
+            </div>
+                                        </div>
+        </div>
+            </div>
+</section>
+
+  <section class="relative px-4 grid grid-cols-6 md:grid-cols-12 w-full gap-5 lg:gap-8">
+    
+<nav class="
+  block fixed col-span-full row-start-1 bottom-6.5 left-[50%] translate-x-[-50%] w-[calc(100%-72px)] border-lightborder z-10
+  lg:left-[initial] lg:translate-x-[initial] lg:bottom-[initial] lg:w-full lg:self-start lg:flex lg:flex-col lg:h-[calc(100vh-68px-var(--wp-admin-bar-height,0px))] lg:sticky lg:top-[calc(68px+var(--wp-admin-bar-height,0px))] lg:col-start-1 lg:col-end-4 lg:border-r-1
+
+  "
+  aria-label="Contents">
+    <div class="w-full py-8 text-sans-sm hidden lg:block lg:z-10 overflow-y-auto">
+      <div class="flex flex-col items-start lg:pr-6">
+        <h2 class="font-bold text-gray mb-3">Contents</h2>
+          <ol class="w-full flex flex-col text-gray [counter-reset:toc-number] [&>*+*]:mt-2">
+
+                          <li class="flex-row [counter-increment:toc-number] before:content-[counter(toc-number)_'\00a0\00a0'] before:absolute before:pointer-events-none before:block before:w-[1.75em] before:left-0 relative pl-[1.75em]"
+
+              >
+                                  <a class="inline-block subtle-link pr-[20px]" href="#0-how-we-make-and-check-our-forecasts">How we make and check our forecasts</a>
+                              </li>
+                          <li class="flex-row [counter-increment:toc-number] before:content-[counter(toc-number)_'\00a0\00a0'] before:absolute before:pointer-events-none before:block before:w-[1.75em] before:left-0 relative pl-[1.75em]"
+
+              x-data="{ open: false, toggle() { this.open = ! this.open } }">
+                                  <div class="flex items-start justify-between gap-3 w-full">
+                    <a class="inline-block subtle-link flex-1" href="#1-results">Results</a>
+                    <button class="cursor-pointer transition-transform ml-auto mt-1" :class="open ? 'rotate-180 text-gray-mid' : 'rotate-0 text-gray'" @click="toggle()" aria-label="Toggle subheadings">
+                      <svg class="size-3 text-gray=mid" viewBox="0 0 12 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </button>
+                  </div>
+                  <div x-show="open" x-collapse class="w-full">
+                    <ul class="w-full flex pb-4 flex-col mt-2 [&>*+*]:mt-2 list-none [&>li]:marker:content-[''] marker:content-['']">
+                                              <li class="w-full marker:content-['']">
+                          <a class="subtle-link pr-[20px] text-gray-mid block w-full" href="#2-1-key-takeaways">Key takeaways</a>
+                        </li>
+                                              <li class="w-full marker:content-['']">
+                          <a class="subtle-link pr-[20px] text-gray-mid block w-full" href="#2-2-how-many-predictions-have-we-made">How many predictions have we made?</a>
+                        </li>
+                                              <li class="w-full marker:content-['']">
+                          <a class="subtle-link pr-[20px] text-gray-mid block w-full" href="#2-3-calibration">Calibration</a>
+                        </li>
+                                              <li class="w-full marker:content-['']">
+                          <a class="subtle-link pr-[20px] text-gray-mid block w-full" href="#2-4-brier-scores-and-resolution">Brier scores and resolution</a>
+                        </li>
+                                              <li class="w-full marker:content-['']">
+                          <a class="subtle-link pr-[20px] text-gray-mid block w-full" href="#2-5-longer-time-horizons-dont-hurt-accuracy">Longer time horizons don’t hurt accuracy</a>
+                        </li>
+                                          </ul>
+                  </div>
+                              </li>
+                          <li class="flex-row [counter-increment:toc-number] before:content-[counter(toc-number)_'\00a0\00a0'] before:absolute before:pointer-events-none before:block before:w-[1.75em] before:left-0 relative pl-[1.75em]"
+
+              >
+                                  <a class="inline-block subtle-link pr-[20px]" href="#2-caveats-and-sources-of-bias">Caveats and sources of bias</a>
+                              </li>
+                      </ol>
+        </div>
+      </div>
+
+      <select
+        id="table-of-contents"
+        name="table-of-contents"
+        class="js-toc bg-surface border border-lightborder text-gray font-bold placeholder:text-gray-mid focus:ring-blue-500 focus:border-blue-500 block w-full px-5 py-2.5 text-sans-sm lg:hidden
+          motion-reduce:transition-none transition-all duration-300 [body:has(.announcement-bar)_&]:opacity-0 [body:has(.announcement-bar)_&]:translate-y-full
+          [body:has(.announcement-bar[data-hidden])_&]:opacity-100 [body:has(.announcement-bar[data-hidden])_&]:delay-200 [body:has(.announcement-bar[data-hidden])_&]:translate-y-0
+      ">
+        <option value="" disabled selected hidden>Contents</option>
+                  <option value="0-how-we-make-and-check-our-forecasts">How we make and check our forecasts</option>
+                            <option value="1-results">Results</option>
+                                    <option value="2-1-key-takeaways">— Key takeaways</option>
+                          <option value="2-2-how-many-predictions-have-we-made">— How many predictions have we made?</option>
+                          <option value="2-3-calibration">— Calibration</option>
+                          <option value="2-4-brier-scores-and-resolution">— Brier scores and resolution</option>
+                          <option value="2-5-longer-time-horizons-dont-hurt-accuracy">— Longer time horizons don’t hurt accuracy</option>
+                                        <option value="2-caveats-and-sources-of-bias">Caveats and sources of bias</option>
+                        </select>
+
+          <div class="hidden lg:flex mt-auto flex-col flex-nowrap justify-end">
+        <div class="hidden lg:block py-10 pr-4">
+          <label for="mce-EMAIL" class="text-serif-sm leading-tight mb-[12px] block">Sign up for occasional news and announcements.</label>
+
+          <form action="https://openphilanthropy.us12.list-manage.com/subscribe/post?u=5f851555ed522f52a8cc7157f&id=204e32798b&f_id=006c0ee9f0" method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate px-5 py-3.5 rounded-[50px] border-1 border-lightborder outline-offset-[-0.50px] focus-within:outline-2 focus-within:outline-blue-500 inline-flex justify-between items-center gap-2.5 text-gray-mid text-sans-sm w-auto lg:w-full" target="_self" novalidate="">
+            <input type="email" name="EMAIL" class="lg:w-full outline-0" id="mce-EMAIL" required="" value="" placeholder="Email">
+            <button name="subscribe" id="mc-embedded-subscribe" class="text-sans-sm text-gray justify-self-end hover:underline cursor-pointer">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    
+  </nav>
+          <div class="col-span-full lg:col-start-4 lg:col-span-6 pt-8 pb-48 wysiwyg">
+        <p><span style="font-weight: 400;">When investigating a grant, Open Philanthropy staff often make probabilistic predictions about grant-related outcomes they care about, e.g. &#8220;I&#8217;m 70% confident the grantee will achieve milestone #1 within 1 year.&#8221; This allows us to learn from the success and failure of our past predictions and get better over time at predicting what will happen if we make one grant vs. another, pursue one strategy vs. another, etc. We hope that this practice will help us make better decisions and thereby enable us to help others as much as possible with our limited time and funding.<span class="footnote_referrer"><a role="button" tabindex="0" onclick="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_1');" onkeypress="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_1');" href="#f+8742+1+1" class="footnote_hard_link"><sup id="footnote_plugin_tooltip_8742_1_1" class="footnote_plugin_tooltip_text">[1]</sup></a><span class="footnote_referrer_base"><span id="r+8742+1+1" class="footnote_referrer_anchor"></span></span><span id="footnote_plugin_tooltip_text_8742_1_1" class="footnote_tooltip">Here is a fuller list of reasons we make explicit quantified forecasts and later check them for accuracy, as described in an internal document by Luke Muehlhauser:
+
+There is some evidence that making and checking quantified forecasts can help you improve the accuracy of your predictions over time,&nbsp;&#x2026; <a class="footnote_tooltip_continue"  onclick="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_1');" href="#f+8742+1+1">Continue reading</a></span></span><script type="text/javascript"> jQuery('#footnote_plugin_tooltip_8742_1_1').tooltip({ tip: '#footnote_plugin_tooltip_text_8742_1_1', tipClass: 'footnote_tooltip', effect: 'fade', predelay: 0, fadeInSpeed: 200, delay: 400, fadeOutSpeed: 200, position: 'top center', relative: true, offset: [-7, 0], });</script></li>
+</ol>
+<p><span style="font-weight: 400;">Thanks to the work of many people, we now have some data on our forecasting accuracy as an organization. In this blog post, I will:</span></p>
+<ol>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Explain how our internal forecasting works.</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Present some key statistics about the volume and accuracy of our predictions.</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Discuss several caveats and sources of bias in our forecasting data: predictions are typically scored by the same person that made them, our set of scored forecasts is not a random or necessarily representative sample of all our forecasts, and all hypotheses discussed here are exploratory.</span></li>
+</ol>
+<h2 class="scroll-mt-[53px] lg:scroll-mt-[67px]" id="0-how-we-make-and-check-our-forecasts"><span style="font-weight: 400;">How we make and check our forecasts</span></h2>
+<p><span style="font-weight: 400;">Grant investigators at Open Philanthropy recommend grants via an </span><span style="font-weight: 400;">internal write-up</span><span style="font-weight: 400;">. This write-up typically includes the case for the grant, reservations and uncertainties about it, and logistical details, among other things. One of the (optional) sections in that write-up is reserved for making predictions. </span></p>
+<p><span style="font-weight: 400;">The prompt looks like this (we&#8217;ve included sample answers):</span></p>
+<p style="padding-left: 40px;"><i><span style="font-weight: 400;">Do you have any new predictions you’re willing to make for this grant? […] A quick tip is to scan your write-up for expectations or worries you could make predictions about. […]</span></i></p>
+<table style="border-collapse: collapse; width: 100%; height: 187px;">
+<tbody>
+<tr style="height: 47px;">
+<td style="width: 59.0044%; height: 47px;" colspan="3"><strong>Predictions</strong></td>
+<td style="width: 40.9957%; height: 47px;" colspan="2"><strong>Scoring (you can leave this blank until you&#8217;re able to score)</strong></td>
+</tr>
+<tr style="height: 71px;">
+<td style="width: 12.6032%; height: 71px;">With X% confidence&#8230;</td>
+<td style="width: 23.0783%; height: 71px;">&#8230;I predict that (yes/no or confidence interval prediction)&#8230;</td>
+<td style="width: 23.3229%; height: 71px;">&#8230;by time Y (ideally a date, not e.g. &#8220;in one year&#8221;)</td>
+<td style="width: 20.9957%; height: 71px;">Score (please stick to True / False / Not Assessed)</td>
+<td style="width: 20%; height: 71px;">Comments or caveats about your score</td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 12.6032%; height: 23px;"><em>30%</em></td>
+<td style="width: 23.0783%; height: 23px;"><em>The grantee will produce outcome Z</em></td>
+<td style="width: 23.3229%; height: 23px;"><em>End of 2021</em></td>
+<td style="width: 20.9957%; height: 23px;"><em> </em></td>
+<td style="width: 20%; height: 23px;"></td>
+</tr>
+</tbody>
+</table>
+<p>&nbsp;</p>
+<p><span style="font-weight: 400;">After a grant recommendation is submitted and approved, the predictions in that table are logged into our Salesforce database for future scoring (as true or false). If the grant is renewed, scoring typically happens during the renewal investigation phase, since that’s when the grant investigator will be collecting information about how the original grant went. If the grant is not renewed, grant investigators are asked to score their predictions after they come due.<span class="footnote_referrer"><a role="button" tabindex="0" onclick="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_2');" onkeypress="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_2');" href="#f+8742+1+2" class="footnote_hard_link"><sup id="footnote_plugin_tooltip_8742_1_2" class="footnote_plugin_tooltip_text">[2]</sup></a><span class="footnote_referrer_base"><span id="r+8742+1+2" class="footnote_referrer_anchor"></span></span><span id="footnote_plugin_tooltip_text_8742_1_2" class="footnote_tooltip">In some rare cases, it’s possible for the people managing the database to score predictions using information available to them. However, predictions tend to be very in-the-weeds, so scoring them typically requires input from the grant investigators who made them.</span></span><script type="text/javascript"> jQuery('#footnote_plugin_tooltip_8742_1_2').tooltip({ tip: '#footnote_plugin_tooltip_text_8742_1_2', tipClass: 'footnote_tooltip', effect: 'fade', predelay: 0, fadeInSpeed: 200, delay: 400, fadeOutSpeed: 200, position: 'top center', relative: true, offset: [-7, 0], });</script></span><span style="font-weight: 400;"> Scores are then logged into our database, and that information is used to produce calibration dashboards for individual grant investigators and teams of investigators working in the same focus area. </span></p>
+<p><span style="font-weight: 400;">A user&#8217;s calibration dashboard (in Salesforce) looks like this:</span></p>
+<p><img fetchpriority="high" decoding="async" class="alignnone wp-image-8744 size-full" src="https://coefficientgiving.org/wp-content/uploads/Calibration-curve-e1654482311518.png" alt="" width="1047" height="495" srcset="https://coefficientgiving.org/wp-content/uploads/Calibration-curve-e1654482311518.png 1047w, https://coefficientgiving.org/wp-content/uploads/Calibration-curve-e1654482311518-300x142.png 300w, https://coefficientgiving.org/wp-content/uploads/Calibration-curve-e1654482311518-1024x484.png 1024w, https://coefficientgiving.org/wp-content/uploads/Calibration-curve-e1654482311518-768x363.png 768w, https://coefficientgiving.org/wp-content/uploads/Calibration-curve-e1654482311518-320x151.png 320w" sizes="(max-width: 1047px) 100vw, 1047px" /></p>
+<p>&nbsp;</p>
+<p><span style="font-weight: 400;">The calibration curve tells the user where they are well-calibrated vs. overconfident vs. underconfident. If a forecaster is well-calibrated for a given forecast &#8220;bucket&#8221; (e.g. forecasts they made with 65%-75% confidence), then the percent of forecasts that resolved as &#8220;true&#8221; should match that bucket&#8217;s confidence level (e.g. they should have come true 65%-75% of the time). On the chart, their </span><span style="font-weight: 400;">observed calibration (the red dot)</span><span style="font-weight: 400;"> should be close to </span><span style="font-weight: 400;">perfect calibration (the gray dot) </span><span style="font-weight: 400;">for that bucket.<span class="footnote_referrer"><a role="button" tabindex="0" onclick="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_3');" onkeypress="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_3');" href="#f+8742+1+3" class="footnote_hard_link"><sup id="footnote_plugin_tooltip_8742_1_3" class="footnote_plugin_tooltip_text">[3]</sup></a><span class="footnote_referrer_base"><span id="r+8742+1+3" class="footnote_referrer_anchor"></span></span><span id="footnote_plugin_tooltip_text_8742_1_3" class="footnote_tooltip">The horizontal coordinate of the gray dots is calculated by averaging the confidence of all the predictions in each bin. Note that this is in general different from the midpoint of the bin; for example, if there are only two predictions in the 45%-55% bin and they have 46% and 48% confidence,&nbsp;&#x2026; <a class="footnote_tooltip_continue"  onclick="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_3');" href="#f+8742+1+3">Continue reading</a></span></span><script type="text/javascript"> jQuery('#footnote_plugin_tooltip_8742_1_3').tooltip({ tip: '#footnote_plugin_tooltip_text_8742_1_3', tipClass: 'footnote_tooltip', effect: 'fade', predelay: 0, fadeInSpeed: 200, delay: 400, fadeOutSpeed: 200, position: 'top center', relative: true, offset: [-7, 0], });</script></span><span style="font-weight: 400;"> If it&#8217;s not, then the forecaster may be overconfident or underconfident for that bucket — for example, if things they predict with 65%-75% confidence happen only 40% of the time (overconfidence). (A bucket can also be empty if the user hasn&#8217;t made any forecasts within that confidence range.)</span></p>
+<p><span style="font-weight: 400;">Each bucket also shows a </span><span style="font-weight: 400;">90% </span><a href="https://en.wikipedia.org/wiki/Credible_interval"><span style="font-weight: 400;">credible interval</span></a><span style="font-weight: 400;"> (the blue line) that indicates how strong the evidence is that the forecaster’s calibration in that bucket matches their </span><span style="font-weight: 400;">observed calibration</span><span style="font-weight: 400;">, based on how many predictions they&#8217;ve made in that bucket. As a rule of thumb, if the </span><span style="font-weight: 400;">credible interval</span><span style="font-weight: 400;"> overlaps with the line of </span><span style="font-weight: 400;">perfect calibration,</span><span style="font-weight: 400;"> that means there’s no strong evidence that they are miscalibrated in that bucket. As a user makes more predictions, the blue lines shrink, giving that user a clearer picture of their calibration.</span></p>
+<p><span style="font-weight: 400;">In the future, we hope to add more features to these dashboards, such as more powerful filters and additional metrics of accuracy (e.g. </span><a href="https://en.wikipedia.org/wiki/Brier_score"><span style="font-weight: 400;">Brier scores</span></a><span style="font-weight: 400;">).</span></p>
+<h2 class="scroll-mt-[53px] lg:scroll-mt-[67px]" id="1-results"><span style="font-weight: 400;">Results</span></h2>
+<h3 class="scroll-mt-[75px] lg:scroll-mt-[85px]" id="2-1-key-takeaways"><strong>Key takeaways</strong></h3>
+<ol>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">We&#8217;ve made 2850 predictions so far. 743 of these have come due </span><i><span style="font-weight: 400;">and </span></i><span style="font-weight: 400;">been scored as true or false. [</span><a href="https://coefficientgiving.org/research/how-accurate-are-our-predictions/#22-how-many-predictions-have-we-made"><span style="font-weight: 400;">more</span></a><span style="font-weight: 400;">]</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Overall, we are reasonably well-calibrated, except for being overconfident about the predictions we make with 90%+ confidence. [</span><a href="https://coefficientgiving.org/research/how-accurate-are-our-predictions/#23-calibration"><span style="font-weight: 400;">more</span></a><span style="font-weight: 400;">]</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">The organization-wide Brier score (measuring both calibration and resolution) is .217, which is somewhat better than chance (.250). This requires careful interpretation, but in short we think that our reasonably good Brier score is mostly driven by good calibration, while resolution has more room for improvement (but this may not be worth the effort). [</span><a href="https://coefficientgiving.org/research/how-accurate-are-our-predictions/#24-brier-scores-and-resolution"><span style="font-weight: 400;">more</span></a><span style="font-weight: 400;">]</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">About half (49%) of our predictions have a time horizon of ≤2 years, and only 13% of predictions have a time horizon of ≥4 years. There&#8217;s no clear relationship between accuracy and time horizon, suggesting that shorter-range forecasts aren&#8217;t inherently easier, at least among the short- and long-term forecasts we&#8217;re choosing to make. [</span><a href="https://coefficientgiving.org/research/how-accurate-are-our-predictions/#25-longer-time-horizons-dont-hurt-accuracy"><span style="font-weight: 400;">more</span></a><span style="font-weight: 400;">]</span></li>
+</ol>
+<h3 class="scroll-mt-[75px] lg:scroll-mt-[85px]" id="2-2-how-many-predictions-have-we-made"><strong>How many predictions have we made?</strong></h3>
+<p><span style="font-weight: 400;">As of March 16, 2022, we&#8217;ve made 2850 predictions. Of the 1345 that are ready to be scored, we&#8217;ve thus far assessed 743 of them as true or false. (Many &#8220;overdue&#8221; predictions will be scored when the relevant grant comes up for renewal.) Further details are in a footnote.</span><span style="font-weight: 400;"><span class="footnote_referrer"><a role="button" tabindex="0" onclick="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_4');" onkeypress="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_4');" href="#f+8742+1+4" class="footnote_hard_link"><sup id="footnote_plugin_tooltip_8742_1_4" class="footnote_plugin_tooltip_text">[4]</sup></a><span class="footnote_referrer_base"><span id="r+8742+1+4" class="footnote_referrer_anchor"></span></span><span id="footnote_plugin_tooltip_text_8742_1_4" class="footnote_tooltip">Our stats as of 2022-03-16 are as follows (italics means the percentage is taken over scored predictions, not total):
+
+
+
+Status
+Number
+%
+
+
+Scored
+True
+382
+45%
+
+
+False
+361
+42%
+
+
+Not Assessed
+115
+13%
+
+
+Total Scored
+858
+30%
+
+
+Not scored
+Not Yet Due
+1,448
+51%
+
+
+Overdue
+487
+17%
+
+
+Missing End&nbsp;&#x2026; <a class="footnote_tooltip_continue"  onclick="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_4');" href="#f+8742+1+4">Continue reading</a></span></span><script type="text/javascript"> jQuery('#footnote_plugin_tooltip_8742_1_4').tooltip({ tip: '#footnote_plugin_tooltip_text_8742_1_4', tipClass: 'footnote_tooltip', effect: 'fade', predelay: 0, fadeInSpeed: 200, delay: 400, fadeOutSpeed: 200, position: 'top center', relative: true, offset: [-7, 0], });</script></li>
+</ul>
+<p><span style="font-weight: 400;">What kinds of predictions do we make? Here are some examples:</span></p>
+<ul>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">“[20% chance that] at least one human challenge trial study is conducted on a COVID-19 vaccine candidate [by Jul 1, 2022]”</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">“</span><span style="font-weight: 400;">[The grantee] will play a lead role… in securing &gt;20 new global cage-free commitments by the end of 2019, improving the welfare of &gt;20M hens </span><span style="font-weight: 400;">if implemented”</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">&#8220;[70% chance that] by Jan 1, 2018, [the grantee] will have staff working in at least two European countries apart from [the UK]&#8221;</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">“60% chance [the grantee] will hire analysts and other support staff within 3 months of receiving this grant and 2-3 senior associates and a comms person within 6-9 months of receiving this grant”</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">“70% chance that the project identifies ~100 geographically diverse advocates and groups for re-grants”</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">“[80% chance that] we will want to renew [this grant]”</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">&#8220;75% chance that [an expert we trust] will think [the grantee’s] work is &#8216;very good&#8217; after 2 years&#8221;</span></li>
+</ul>
+<p><span style="font-weight: 400;">Some focus areas<span class="footnote_referrer"><a role="button" tabindex="0" onclick="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_5');" onkeypress="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_5');" href="#f+8742+1+5" class="footnote_hard_link"><sup id="footnote_plugin_tooltip_8742_1_5" class="footnote_plugin_tooltip_text">[5]</sup></a><span class="footnote_referrer_base"><span id="r+8742+1+5" class="footnote_referrer_anchor"></span></span><span id="footnote_plugin_tooltip_text_8742_1_5" class="footnote_tooltip">We’re leaving out focus areas with less than $10M moved in the subsequent analyses. The excluded focus areas are South Asian Air Quality, History of Philanthropy, and Global Health and Wellbeing.</span></span><script type="text/javascript"> jQuery('#footnote_plugin_tooltip_8742_1_5').tooltip({ tip: '#footnote_plugin_tooltip_text_8742_1_5', tipClass: 'footnote_tooltip', effect: 'fade', predelay: 0, fadeInSpeed: 200, delay: 400, fadeOutSpeed: 200, position: 'top center', relative: true, offset: [-7, 0], });</script></span><span style="font-weight: 400;"> are responsible for most predictions, but this is mainly driven by the number of grant write-ups produced for each focus area. The number of predictions per grant write-up ranges from 3 to 8 and is similar across focus areas. Larger grants tend to have more predictions attached to them. We averaged about 1 prediction per $1 million moved, with significant differences across grants and focus areas.</span></p>
+<h3 class="scroll-mt-[75px] lg:scroll-mt-[85px]" id="2-3-calibration"><strong>Calibration</strong></h3>
+<p><span style="font-weight: 400;">Good predictors should be calibrated. If a predictor is well-calibrated, that means that things they expect to happen with 20% confidence do in fact happen roughly 20% of the time, things they expect with 80% confidence happen roughly 80% of the time, and so on.<span class="footnote_referrer"><a role="button" tabindex="0" onclick="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_6');" onkeypress="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_6');" href="#f+8742+1+6" class="footnote_hard_link"><sup id="footnote_plugin_tooltip_8742_1_6" class="footnote_plugin_tooltip_text">[6]</sup></a><span class="footnote_referrer_base"><span id="r+8742+1+6" class="footnote_referrer_anchor"></span></span><span id="footnote_plugin_tooltip_text_8742_1_6" class="footnote_tooltip">This sentence and some other explanatory language in this report are borrowed from an internal guide about forecasting written by Luke Muehlhauser.</span></span><script type="text/javascript"> jQuery('#footnote_plugin_tooltip_8742_1_6').tooltip({ tip: '#footnote_plugin_tooltip_text_8742_1_6', tipClass: 'footnote_tooltip', effect: 'fade', predelay: 0, fadeInSpeed: 200, delay: 400, fadeOutSpeed: 200, position: 'top center', relative: true, offset: [-7, 0], });</script></span><span style="font-weight: 400;"> Our organization-wide calibration curve looks like this:</span></p>
+<p><img decoding="async" class="alignnone wp-image-8745 size-full" src="https://coefficientgiving.org/wp-content/uploads/Open-Phil-Calibration-Data.png" alt="" width="949" height="546" srcset="https://coefficientgiving.org/wp-content/uploads/Open-Phil-Calibration-Data.png 949w, https://coefficientgiving.org/wp-content/uploads/Open-Phil-Calibration-Data-300x173.png 300w, https://coefficientgiving.org/wp-content/uploads/Open-Phil-Calibration-Data-768x442.png 768w, https://coefficientgiving.org/wp-content/uploads/Open-Phil-Calibration-Data-320x184.png 320w" sizes="(max-width: 949px) 100vw, 949px" /></p>
+<p><span style="font-weight: 400;">To produce this plot, prediction confidences were binned in 10% increments. For example, the leftmost dot summarizes all predictions made with 0%-10% confidence. It appears at the 6% confidence mark because that&#8217;s the average confidence of predictions in the 0%-10% range, and it shows that 12% of those predictions came true. The dashed gray line represents perfect calibration. </span></p>
+<p><span style="font-weight: 400;">The vertical black lines are 90% credible intervals around the point estimates for each bin. If the bar is wider, that generally means we&#8217;re less sure about our calibration for that confidence range because we have fewer data points in that confidence range.<span class="footnote_referrer"><a role="button" tabindex="0" onclick="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_7');" onkeypress="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_7');" href="#f+8742+1+7" class="footnote_hard_link"><sup id="footnote_plugin_tooltip_8742_1_7" class="footnote_plugin_tooltip_text">[7]</sup></a><span class="footnote_referrer_base"><span id="r+8742+1+7" class="footnote_referrer_anchor"></span></span><span id="footnote_plugin_tooltip_text_8742_1_7" class="footnote_tooltip">These intervals assume a uniform prior over <i>(0, 1)</i>. This means that, for a bin with <i>T</i> true predictions and <i>F</i> false predictions, the intervals are calculated using a <i>Beta(T+1, F+1)</i> distribution.</span></span><script type="text/javascript"> jQuery('#footnote_plugin_tooltip_8742_1_7').tooltip({ tip: '#footnote_plugin_tooltip_text_8742_1_7', tipClass: 'footnote_tooltip', effect: 'fade', predelay: 0, fadeInSpeed: 200, delay: 400, fadeOutSpeed: 200, position: 'top center', relative: true, offset: [-7, 0], });</script></span><span style="font-weight: 400;"> All the bins have at least 40 resolved predictions except the last one, which only has 8 – hence the wider interval. A table with the number of true / false predictions in each bin can be found in a footnote.<span class="footnote_referrer"><a role="button" tabindex="0" onclick="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_8');" onkeypress="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_8');" href="#f+8742+1+8" class="footnote_hard_link"><sup id="footnote_plugin_tooltip_8742_1_8" class="footnote_plugin_tooltip_text">[8]</sup></a><span class="footnote_referrer_base"><span id="r+8742+1+8" class="footnote_referrer_anchor"></span></span><span id="footnote_plugin_tooltip_text_8742_1_8" class="footnote_tooltip">Detailed calibration data for each bin are provided below. Note that intervals are open to the left and closed to the right; a 30% prediction would be included in the 20-30 bin, but a 20% prediction would be included in the 10-20 bin.
+
+
+
+Confidence&nbsp;&#x2026; <a class="footnote_tooltip_continue"  onclick="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_8');" href="#f+8742+1+8">Continue reading</a></span></span><script type="text/javascript"> jQuery('#footnote_plugin_tooltip_8742_1_8').tooltip({ tip: '#footnote_plugin_tooltip_text_8742_1_8', tipClass: 'footnote_tooltip', effect: 'fade', predelay: 0, fadeInSpeed: 200, delay: 400, fadeOutSpeed: 200, position: 'top center', relative: true, offset: [-7, 0], });</script></p>
+<p><span style="font-weight: 400;">The plot shows that Open Philanthropy is reasonably well-calibrated as a whole, except for predictions we made with 90%+ confidence (those events only happened slightly more than half the time) and possibly also in the 70%-80% range (those events happened slightly less than 70% of the time). In light of this, the “typical” Open Phil predictor should be less bold and push predictions that feel &#8220;almost certain&#8221; towards a lower number.<span class="footnote_referrer"><a role="button" tabindex="0" onclick="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_9');" onkeypress="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_9');" href="#f+8742+1+9" class="footnote_hard_link"><sup id="footnote_plugin_tooltip_8742_1_9" class="footnote_plugin_tooltip_text">[9]</sup></a><span class="footnote_referrer_base"><span id="r+8742+1+9" class="footnote_referrer_anchor"></span></span><span id="footnote_plugin_tooltip_text_8742_1_9" class="footnote_tooltip">However, given that there is high variance in calibration across predictors, this may not be the best idea in all cases. For personal advice, predictors may wish to refer to their own calibration curve, or their team&#8217;s curve.</span></span><script type="text/javascript"> jQuery('#footnote_plugin_tooltip_8742_1_9').tooltip({ tip: '#footnote_plugin_tooltip_text_8742_1_9', tipClass: 'footnote_tooltip', effect: 'fade', predelay: 0, fadeInSpeed: 200, delay: 400, fadeOutSpeed: 200, position: 'top center', relative: true, offset: [-7, 0], });</script></span></p>
+<h3 class="scroll-mt-[75px] lg:scroll-mt-[85px]" id="2-4-brier-scores-and-resolution"><strong>Brier scores and resolution</strong></h3>
+<p><span style="font-weight: 400;">On top of being well calibrated, good predictors should give high probability to events that end up happening and low probability to events that don&#8217;t. This isn&#8217;t captured by calibration. For example, imagine a simplified world in which individual stocks go up and down in price but the overall value of the stock market stays the same, and there aren&#8217;t any trading fees. In this world, one way to be well-calibrated is to make predictions about whether randomly chosen stocks will go up or down over the next month, and for each prediction just say &#8220;I&#8217;m 50% confident it&#8217;ll go up.&#8221; Since a randomly chosen stock will indeed go up over the next month about 50% of the time (and down the other 50% of the time), you&#8217;ll achieve perfect calibration! This good calibration will spare you from the pain of </span><i><span style="font-weight: 400;">losing</span></i><span style="font-weight: 400;"> money, but it won&#8217;t help you </span><i><span style="font-weight: 400;">make</span></i><span style="font-weight: 400;"> any money either. However, you </span><i><span style="font-weight: 400;">will</span></i><span style="font-weight: 400;"> make lots of money if you can predict with 60% (calibrated) confidence which stocks will go up vs. down, and you&#8217;ll make even </span><i><span style="font-weight: 400;">more</span></i><span style="font-weight: 400;"> money if you can predict with 80% calibrated confidence which stocks will go up vs. down. If you could do that, then your stock predictions would be not just well-calibrated but also have good &#8220;resolution.&#8221; </span></p>
+<p><span style="font-weight: 400;">A metric that captures both aspects of what makes a good predictor is the </span><a href="https://en.wikipedia.org/wiki/Brier_score"><span style="font-weight: 400;">Brier score</span></a><span style="font-weight: 400;"> (also explained in a footnote<span class="footnote_referrer"><a role="button" tabindex="0" onclick="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_10');" onkeypress="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_10');" href="#f+8742+1+10" class="footnote_hard_link"><sup id="footnote_plugin_tooltip_8742_1_10" class="footnote_plugin_tooltip_text">[10]</sup></a><span class="footnote_referrer_base"><span id="r+8742+1+10" class="footnote_referrer_anchor"></span></span><span id="footnote_plugin_tooltip_text_8742_1_10" class="footnote_tooltip">For binary events, the Brier score can be defined as
+\( BS\,=\,\frac{1}{n} \sum_{i=1}^n (P_i\,-\,Y_i)^2 \)
+Where \( i = 1,&#8230;,N \) ranges over events, \( p_i \) is the forecasted probability that the i-th event resolves True, and \( Y_i \) is the actual outcome of the i-th event (1 if True, 0&nbsp;&#x2026; <a class="footnote_tooltip_continue"  onclick="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_10');" href="#f+8742+1+10">Continue reading</a></span></span><script type="text/javascript"> jQuery('#footnote_plugin_tooltip_8742_1_10').tooltip({ tip: '#footnote_plugin_tooltip_text_8742_1_10', tipClass: 'footnote_tooltip', effect: 'fade', predelay: 0, fadeInSpeed: 200, delay: 400, fadeOutSpeed: 200, position: 'top center', relative: true, offset: [-7, 0], });</script><span style="font-weight: 400;">). The most illustrative examples are:</span></p>
+<ol>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">A perfect predictor (100% confidence on things that happen, 0% confidence on things that don’t) would get a Brier score of 0.</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">A perfect anti-predictor (0% confidence on things that happen, 100% confidence on things that don&#8217;t) would get a score of 1.</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">A predictor that always predicts 50% would get a score of 0.25 (assuming the events they predict happen half the time). Thus, a score higher than 0.25 means someone’s accuracy is no better than if they simply guessed 50% for everything.</span></li>
+</ol>
+<p><span style="font-weight: 400;">The mean Brier score across all our predictions is 0.217, and the median is 0.160. (Remember, lower is better.) 75% of focus area Brier scores are under 0.25 (i.e. they’re better than chance).<span class="footnote_referrer"><a role="button" tabindex="0" onclick="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_11');" onkeypress="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_11');" href="#f+8742+1+11" class="footnote_hard_link"><sup id="footnote_plugin_tooltip_8742_1_11" class="footnote_plugin_tooltip_text">[11]</sup></a><span class="footnote_referrer_base"><span id="r+8742+1+11" class="footnote_referrer_anchor"></span></span><span id="footnote_plugin_tooltip_text_8742_1_11" class="footnote_tooltip">A score of 0.25 is a reasonable baseline in our case because the base rate for past predictions happens to be very close to 50%. This means that predictors in the future could state 50% confidence on all predictions and, assuming the base rate stays the same (i.e. the population of questions that&nbsp;&#x2026; <a class="footnote_tooltip_continue"  onclick="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_11');" href="#f+8742+1+11">Continue reading</a></span></span><script type="text/javascript"> jQuery('#footnote_plugin_tooltip_8742_1_11').tooltip({ tip: '#footnote_plugin_tooltip_text_8742_1_11', tipClass: 'footnote_tooltip', effect: 'fade', predelay: 0, fadeInSpeed: 200, delay: 400, fadeOutSpeed: 200, position: 'top center', relative: true, offset: [-7, 0], });</script></span><span style="font-weight: 400;"> </span></p>
+<p><span style="font-weight: 400;">This rather modest<span class="footnote_referrer"><a role="button" tabindex="0" onclick="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_12');" onkeypress="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_12');" href="#f+8742+1+12" class="footnote_hard_link"><sup id="footnote_plugin_tooltip_8742_1_12" class="footnote_plugin_tooltip_text">[12]</sup></a><span class="footnote_referrer_base"><span id="r+8742+1+12" class="footnote_referrer_anchor"></span></span><span id="footnote_plugin_tooltip_text_8742_1_12" class="footnote_tooltip">For comparison, first-year participants in the Good Judgment Project (GJP) that were not given any training got a score of 0.21 (appears as 0.42 in table 4 here; Tetlock et al. scale their Brier score such that, for binary questions, we&#8217;d need to multiply our scores by 2 to get numbers with&nbsp;&#x2026; <a class="footnote_tooltip_continue"  onclick="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_12');" href="#f+8742+1+12">Continue reading</a></span></span><script type="text/javascript"> jQuery('#footnote_plugin_tooltip_8742_1_12').tooltip({ tip: '#footnote_plugin_tooltip_text_8742_1_12', tipClass: 'footnote_tooltip', effect: 'fade', predelay: 0, fadeInSpeed: 200, delay: 400, fadeOutSpeed: 200, position: 'top center', relative: true, offset: [-7, 0], });</script></span><span style="font-weight: 400;"> Brier score together with overall good calibration implies our forecasts have low resolution.<span class="footnote_referrer"><a role="button" tabindex="0" onclick="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_13');" onkeypress="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_13');" href="#f+8742+1+13" class="footnote_hard_link"><sup id="footnote_plugin_tooltip_8742_1_13" class="footnote_plugin_tooltip_text">[13]</sup></a><span class="footnote_referrer_base"><span id="r+8742+1+13" class="footnote_referrer_anchor"></span></span><span id="footnote_plugin_tooltip_text_8742_1_13" class="footnote_tooltip">For a base rate of 50%, resolution ranges from 0 (worst) to 0.25 (best). OP’s resolution is 0.037.</span></span><script type="text/javascript"> jQuery('#footnote_plugin_tooltip_8742_1_13').tooltip({ tip: '#footnote_plugin_tooltip_text_8742_1_13', tipClass: 'footnote_tooltip', effect: 'fade', predelay: 0, fadeInSpeed: 200, delay: 400, fadeOutSpeed: 200, position: 'top center', relative: true, offset: [-7, 0], });</script></span> <a href="https://coefficientgiving.org/team/luke-muehlhauser"><span style="font-weight: 400;">Luke</span></a><span style="font-weight: 400;">’s intuition on why there’s a significant difference in performance between these two dimensions of accuracy is that good calibration can probably be achieved through sheer reflection and </span><a href="https://coefficientgiving.org/blog/efforts-improve-accuracy-our-judgments-and-forecasts#Calibration_training"><span style="font-weight: 400;">training</span></a><span style="font-weight: 400;">, just by being aware of the limits of one’s own knowledge, whereas resolution requires gathering and evaluating information about the topic at hand and carefully using it to produce a quantified forecast, something our grant investigators aren&#8217;t typically doing in much detail (most of our forecasts are produced in seconds or minutes). If this explanation is right, getting better Brier scores would require spending significantly more time on each forecast. We’re uncertain whether this would be worth the effort, since calibration alone can be fairly useful for decision-making and is probably much less costly to achieve, and our grant investigators have many other responsibilities besides making predictions.</span></p>
+<h3 class="scroll-mt-[75px] lg:scroll-mt-[85px]" id="2-5-longer-time-horizons-dont-hurt-accuracy"><strong>Longer time horizons don’t hurt accuracy</strong></h3>
+<p><span style="font-weight: 400;">Almost half of all our predictions are made less than 2 years before they will resolve (e.g. the prediction might be &#8220;X will happen within two years&#8221;),<span class="footnote_referrer"><a role="button" tabindex="0" onclick="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_14');" onkeypress="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_14');" href="#f+8742+1+14" class="footnote_hard_link"><sup id="footnote_plugin_tooltip_8742_1_14" class="footnote_plugin_tooltip_text">[14]</sup></a><span class="footnote_referrer_base"><span id="r+8742+1+14" class="footnote_referrer_anchor"></span></span><span id="footnote_plugin_tooltip_text_8742_1_14" class="footnote_tooltip">A caveat about this data: I&#8217;m taking the difference between &#8216;End Date&#8217; (i.e. when a prediction is ready to be assessed) and &#8216;Investigation Close Date&#8217; (the date the investigator submitted their request for conditional approval). This underestimates the time span&nbsp;&#x2026; <a class="footnote_tooltip_continue"  onclick="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_14');" href="#f+8742+1+14">Continue reading</a></span></span><script type="text/javascript"> jQuery('#footnote_plugin_tooltip_8742_1_14').tooltip({ tip: '#footnote_plugin_tooltip_text_8742_1_14', tipClass: 'footnote_tooltip', effect: 'fade', predelay: 0, fadeInSpeed: 200, delay: 400, fadeOutSpeed: 200, position: 'top center', relative: true, offset: [-7, 0], });</script></span><span style="font-weight: 400;"> with ~75% being less than 3 years out. Very few predictions are about events decades into the future.</span></p>
+<p><img decoding="async" class="alignnone wp-image-8746 size-full" src="https://coefficientgiving.org/wp-content/uploads/Forecasting-Time-Horizons.png" alt="" width="874" height="539" srcset="https://coefficientgiving.org/wp-content/uploads/Forecasting-Time-Horizons.png 874w, https://coefficientgiving.org/wp-content/uploads/Forecasting-Time-Horizons-300x185.png 300w, https://coefficientgiving.org/wp-content/uploads/Forecasting-Time-Horizons-768x474.png 768w, https://coefficientgiving.org/wp-content/uploads/Forecasting-Time-Horizons-320x197.png 320w" sizes="(max-width: 874px) 100vw, 874px" /></p>
+<p><span style="font-weight: 400;">It&#8217;s reasonable to assume that (all else equal) the longer the time horizon, the harder it is to make accurate predictions.<span class="footnote_referrer"><a role="button" tabindex="0" onclick="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_15');" onkeypress="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_15');" href="#f+8742+1+15" class="footnote_hard_link"><sup id="footnote_plugin_tooltip_8742_1_15" class="footnote_plugin_tooltip_text">[15]</sup></a><span class="footnote_referrer_base"><span id="r+8742+1+15" class="footnote_referrer_anchor"></span></span><span id="footnote_plugin_tooltip_text_8742_1_15" class="footnote_tooltip">This is in line with evidence from GJP and (less so) Metaculus showing that accuracy drops as time until question resolution increases. However, note that the opposite holds for PredictionBook, i.e. Brier scores tend to get better the longer the time horizon. Our working hypothesis to explain this&nbsp;&#x2026; <a class="footnote_tooltip_continue"  onclick="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_15');" href="#f+8742+1+15">Continue reading</a></span></span><script type="text/javascript"> jQuery('#footnote_plugin_tooltip_8742_1_15').tooltip({ tip: '#footnote_plugin_tooltip_text_8742_1_15', tipClass: 'footnote_tooltip', effect: 'fade', predelay: 0, fadeInSpeed: 200, delay: 400, fadeOutSpeed: 200, position: 'top center', relative: true, offset: [-7, 0], });</script></span><span style="font-weight: 400;"> However, our longer-horizon forecasts are about as accurate as our shorter-horizon forecasts.</span></p>
+<p><img loading="lazy" decoding="async" class="alignnone wp-image-8747 size-full" src="https://coefficientgiving.org/wp-content/uploads/Forecasting-Time-Horizons-II.png" alt="" width="915" height="529" srcset="https://coefficientgiving.org/wp-content/uploads/Forecasting-Time-Horizons-II.png 915w, https://coefficientgiving.org/wp-content/uploads/Forecasting-Time-Horizons-II-300x173.png 300w, https://coefficientgiving.org/wp-content/uploads/Forecasting-Time-Horizons-II-768x444.png 768w, https://coefficientgiving.org/wp-content/uploads/Forecasting-Time-Horizons-II-320x185.png 320w" sizes="auto, (max-width: 915px) 100vw, 915px" /></p>
+<p><span style="font-weight: 400;">A possible explanation is question selection. Grant investigators may be less willing to produce long-range forecasts about things that are particularly hard to predict because the inherent uncertainty looks insurmountable. This may not be the case for short-range forecasts, since for these most of the information is already available.<span class="footnote_referrer"><a role="button" tabindex="0" onclick="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_16');" onkeypress="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_16');" href="#f+8742+1+16" class="footnote_hard_link"><sup id="footnote_plugin_tooltip_8742_1_16" class="footnote_plugin_tooltip_text">[16]</sup></a><span class="footnote_referrer_base"><span id="r+8742+1+16" class="footnote_referrer_anchor"></span></span><span id="footnote_plugin_tooltip_text_8742_1_16" class="footnote_tooltip">This selection effect could come about through several mechanisms. One such mechanism could be picking well-defined processes more often in long-range forecasts than in short-range ones. In those cases, what matters is not the calendar time elapsed between start and end but the number and&nbsp;&#x2026; <a class="footnote_tooltip_continue"  onclick="footnote_moveToReference_8742_1('footnote_plugin_reference_8742_1_16');" href="#f+8742+1+16">Continue reading</a></span></span><script type="text/javascript"> jQuery('#footnote_plugin_tooltip_8742_1_16').tooltip({ tip: '#footnote_plugin_tooltip_text_8742_1_16', tipClass: 'footnote_tooltip', effect: 'fade', predelay: 0, fadeInSpeed: 200, delay: 400, fadeOutSpeed: 200, position: 'top center', relative: true, offset: [-7, 0], });</script></span><span style="font-weight: 400;"> In other words, we might be choosing which specific things to forecast based on how difficult we think they are to forecast regardless of their time horizon, which could explain why our accuracy doesn&#8217;t vary much by time horizon.</span></p>
+<h2 class="scroll-mt-[53px] lg:scroll-mt-[67px]" id="2-caveats-and-sources-of-bias"><span style="font-weight: 400;">Caveats and sources of bias</span></h2>
+<p><span style="font-weight: 400;">There are several reasons why our data and analyses could be biased. While we don’t think these issues undermine our forecasting efforts entirely, we believe it’s important for us to explain them in order to clarify how strong the evidence is for any of our claims. The main issues we could identify are:</span></p>
+<ol>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Predictions are typically written and then later scored by the same person, because the grant investigator who made each prediction is typically also our primary point of contact with the relevant grantee, from whom we typically learn which predictions came true vs. false. This may introduce several biases. For example, predictors may choose events that are inherently easier to predict. Or, they may score ambiguous predictions in a way that benefits their accuracy score. Both things could happen subconsciously.</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">There may be selection effects on which predictions have been scored. For example, many predictions have overdue scores, i.e. they are ready to be evaluated but have not been scored yet. The main reason for this is that some predictions are associated with active grants, i.e. grants that may be renewed in the future. When this happens, our current process is to leave them unscored until the grant investigator writes up the renewal, during which they are prompted to score past predictions. It shouldn&#8217;t be assumed that these unscored predictions are a random sample of all predictions, so excluding them from our analyses may introduce some hard-to-understand biases.</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">The analyses presented here are completely exploratory. All hypotheses were put forward after looking at the data, so this whole exercise should be better thought of as &#8220;narrative speculations&#8221; rather than &#8220;scientific hypothesis testing.&#8221;</span></li>
+</ol>
+<div class="speaker-mute footnotes_reference_container"> <div class="footnote_container_prepare"><p><span role="button" tabindex="0" id="footnotes_container_label_expand_8742_1" class="footnote_reference_container_label pointer" onclick="footnote_expand_reference_container_8742_1();" onkeydown="footnote_expand_reference_container_8742_1();">Footnotes</span><span role="button" tabindex="0" id="footnotes_container_button_plus_8742_1" class="footnote_reference_container_collapse_button" style="" onclick="footnote_expand_reference_container_8742_1();" onkeydown="footnote_expand_reference_container_8742_1();">[+]</span><span role="button" tabindex="0" id="footnotes_container_label_collapse_8742_1" class="footnote_reference_container_label pointer" style="display: none;" onclick="footnote_collapse_reference_container_8742_1();" onkeydown="footnote_collapse_reference_container_8742_1();">Footnotes</span><span role="button" tabindex="0" id="footnotes_container_button_minus_8742_1" class="footnote_reference_container_collapse_button" style="display: none;" onclick="footnote_collapse_reference_container_8742_1();" onkeydown="footnote_collapse_reference_container_8742_1();">[−]</span></p></div> <div id="footnote_references_container_8742_1" style="display: none;"><table class="footnotes_table footnote-reference-container"><caption class="accessibility">Footnotes</caption> <tbody> 
+
+<tr class="footnotes_plugin_reference_row"> <th scope="row" class="footnote_plugin_index_combi pointer"  onclick="footnote_moveToAnchor_8742_1('footnote_plugin_tooltip_8742_1_1');"><a id="footnote_plugin_reference_8742_1_1" href="#r+8742+1+1" title="Alt+ ←" class="footnote_backlink"><span class="footnote_item_base"><span id="f+8742+1+1" class="footnote_item_anchor"></span></span>1</a></th> <td class="footnote_plugin_text"></span><span style="font-weight: 400;">Here is a fuller list of reasons we make explicit quantified forecasts and later check them for accuracy, as described in an internal document by </span><a href="https://coefficientgiving.org/team/luke-muehlhauser"><span style="font-weight: 400;">Luke Muehlhauser</span></a><span style="font-weight: 400;">:</span></p>
+<ol>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">There is some evidence that making and checking quantified forecasts can help you improve the accuracy of your predictions over time, which in theory should improve the quality of our grantmaking decisions (on average, in the long run).</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Quantified predictions can enable clearer communication between grant investigators and decision-makers. For example, if you just say it &#8220;seems likely&#8221; the grantee will hit their key milestone, it&#8217;s unclear whether you mean a 55% chance or a 90% chance.</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Explicit quantified predictions can help you assess grantee performance relative to initial expectations, since it&#8217;s easy to forget exactly what you expected them to accomplish, and with what confidence, unless you wrote down your expectations when you originally made the grant.</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">The impact of our work is often difficult to measure, so it can be difficult for us to identify meaningful feedback loops that can help us learn how to be more effective and hold ourselves accountable to our mission to help others as much as possible. In the absence of clear information about the impact of our work (which is often difficult to obtain in a philanthropic setting), we can sometimes at least learn how accurate our predictions were and hold ourselves accountable to that. For example, we might never know whether our grant caused a grantee to succeed at X and Y, but we can at least check whether the things we predicted would happen did in fact happen, with roughly the frequencies we predicted.</span></td></tr>
+
+<tr class="footnotes_plugin_reference_row"> <th scope="row" class="footnote_plugin_index_combi pointer"  onclick="footnote_moveToAnchor_8742_1('footnote_plugin_tooltip_8742_1_2');"><a id="footnote_plugin_reference_8742_1_2" href="#r+8742+1+2" title="Alt+ ←" class="footnote_backlink"><span class="footnote_item_base"><span id="f+8742+1+2" class="footnote_item_anchor"></span></span>2</a></th> <td class="footnote_plugin_text">In some rare cases, it’s possible for the people managing the database to score predictions using information available to them. However, predictions tend to be very in-the-weeds, so scoring them typically requires input from the grant investigators who made them.</td></tr>
+
+<tr class="footnotes_plugin_reference_row"> <th scope="row" class="footnote_plugin_index_combi pointer"  onclick="footnote_moveToAnchor_8742_1('footnote_plugin_tooltip_8742_1_3');"><a id="footnote_plugin_reference_8742_1_3" href="#r+8742+1+3" title="Alt+ ←" class="footnote_backlink"><span class="footnote_item_base"><span id="f+8742+1+3" class="footnote_item_anchor"></span></span>3</a></th> <td class="footnote_plugin_text">The horizontal coordinate of the gray dots is calculated by averaging the confidence of all the predictions in each bin. Note that this is in general different from the midpoint of the bin; for example, if there are only two predictions in the 45%-55% bin and they have 46% and 48% confidence, respectively, then the point of perfect calibration in that bin would be 47%, not 50%.</td></tr>
+
+<tr class="footnotes_plugin_reference_row"> <th scope="row" class="footnote_plugin_index_combi pointer"  onclick="footnote_moveToAnchor_8742_1('footnote_plugin_tooltip_8742_1_4');"><a id="footnote_plugin_reference_8742_1_4" href="#r+8742+1+4" title="Alt+ ←" class="footnote_backlink"><span class="footnote_item_base"><span id="f+8742+1+4" class="footnote_item_anchor"></span></span>4</a></th> <td class="footnote_plugin_text"></span><span style="font-weight: 400;">Our stats as of 2022-03-16 are as follows (</span><i><span style="font-weight: 400;">italics</span></i><span style="font-weight: 400;"> means the percentage is taken over scored predictions, not total):</span></p>
+<table style="border-collapse: collapse; width: 100%; height: 240px;">
+<tbody>
+<tr style="height: 24px;">
+<td style="width: 25%; height: 24px;" colspan="2"><strong>Status</strong></td>
+<td style="width: 25%; height: 24px;"><strong>Number</strong></td>
+<td style="width: 25%; height: 24px;"><strong>%</strong></td>
+</tr>
+<tr style="height: 24px;">
+<td style="width: 25%; height: 96px; vertical-align: top;" rowspan="4">Scored</td>
+<td style="width: 25%; height: 24px;"><span style="font-weight: 400;">True</span></td>
+<td style="width: 25%; height: 24px;"><span style="font-weight: 400;">382</span></td>
+<td style="width: 25%; height: 24px;"><i><span style="font-weight: 400;">45%</span></i></td>
+</tr>
+<tr style="height: 24px;">
+<td style="width: 25%; height: 24px;"><span style="font-weight: 400;">False</span></td>
+<td style="width: 25%; height: 24px;"><span style="font-weight: 400;">361</span></td>
+<td style="width: 25%; height: 24px;"><i><span style="font-weight: 400;">42%</span></i></td>
+</tr>
+<tr style="height: 24px;">
+<td style="width: 25%; height: 24px;"><span style="font-weight: 400;">Not Assessed</span></td>
+<td style="width: 25%; height: 24px;"><span style="font-weight: 400;">115</span></td>
+<td style="width: 25%; height: 24px;"><i><span style="font-weight: 400;">13%</span></i></td>
+</tr>
+<tr style="height: 24px;">
+<td style="width: 25%; height: 24px;"><i><span style="font-weight: 400;">Total Scored</span></i></td>
+<td style="width: 25%; height: 24px;"><span style="font-weight: 400;">858</span></td>
+<td style="width: 25%; height: 24px;"><span style="font-weight: 400;">30%</span></td>
+</tr>
+<tr style="height: 24px;">
+<td style="width: 25%; height: 96px; vertical-align: top;" rowspan="4"><span style="font-weight: 400;">Not scored</span></td>
+<td style="width: 25%; height: 24px;"><span style="font-weight: 400;">Not Yet Due</span></td>
+<td style="width: 25%; height: 24px;"><span style="font-weight: 400;">1,448</span></td>
+<td style="width: 25%; height: 24px;"><span style="font-weight: 400;">51%</span></td>
+</tr>
+<tr style="height: 24px;">
+<td style="width: 25%; height: 24px;"><span style="font-weight: 400;">Overdue</span></td>
+<td style="width: 25%; height: 24px;"><span style="font-weight: 400;">487</span></td>
+<td style="width: 25%; height: 24px;"><span style="font-weight: 400;">17%</span></td>
+</tr>
+<tr style="height: 24px;">
+<td style="width: 25%; height: 24px;"><span style="font-weight: 400;">Missing End Date</span></td>
+<td style="width: 25%; height: 24px;"><span style="font-weight: 400;">57</span></td>
+<td style="width: 25%; height: 24px;"><span style="font-weight: 400;">2%</span></td>
+</tr>
+<tr style="height: 24px;">
+<td style="width: 25%; height: 24px;"><i><span style="font-weight: 400;">Total Not Scored</span></i></td>
+<td style="width: 25%; height: 24px;"><span style="font-weight: 400;">1992</span></td>
+<td style="width: 25%; height: 24px;"><span style="font-weight: 400;">70%</span></td>
+</tr>
+<tr style="height: 24px;">
+<td style="width: 50%; height: 24px;" colspan="2"><i><span style="font-weight: 400;">Total</span></i></td>
+<td style="width: 25%; height: 24px;"><span style="font-weight: 400;">2850</span></td>
+<td style="width: 25%; height: 24px;"><span style="font-weight: 400;">100%</span></td>
+</tr>
+</tbody>
+</table>
+<p><span style="font-weight: 400;">Some categories in the table above deserve further comments:</span></p>
+<ul>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;"><strong>Not Assessed:</strong> There are several reasons why some predictions are not assessed:</span>
+<ul>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;"> Some predictions had vague / subjective resolution criteria (so that it was unclear whether the event happened or not). </span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">We didn&#8217;t check some predictions because it would have taken too much time or effort to do so. </span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Some predictions were premised on a condition that wasn&#8217;t fulfilled (e.g. &#8220;if X happens, the grantee will achieve Y&#8221;, if X never happens). </span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Some predictions were about grants that didn’t happen. </span></li>
+</ul>
+</li>
+</ul>
+<p style="padding-left: 40px;"><span style="font-weight: 400;">We don&#8217;t yet have systematic data to determine which of these reasons are more prevalent, but we may be able to say more about this in the future.</span></p>
+<ul>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;"><strong>Overdue:</strong> Some predictions have overdue scores because they are associated with active grants that may be renewed in the future. In these cases, we don’t request scores from grant investigators until they write up the renewal grant. There may also be some scores we haven’t logged yet due to lack of capacity.</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;"><strong>Missing End Date:</strong> Predictions with no end date can&#8217;t be scored as False (because the event may still happen in the future). We’re currently working with grant investigators to log reasonable end dates for these.</span></td></tr>
+
+<tr class="footnotes_plugin_reference_row"> <th scope="row" class="footnote_plugin_index_combi pointer"  onclick="footnote_moveToAnchor_8742_1('footnote_plugin_tooltip_8742_1_5');"><a id="footnote_plugin_reference_8742_1_5" href="#r+8742+1+5" title="Alt+ ←" class="footnote_backlink"><span class="footnote_item_base"><span id="f+8742+1+5" class="footnote_item_anchor"></span></span>5</a></th> <td class="footnote_plugin_text">We’re leaving out focus areas with less than $10M moved in the subsequent analyses. The excluded focus areas are South Asian Air Quality, History of Philanthropy, and Global Health and Wellbeing.</td></tr>
+
+<tr class="footnotes_plugin_reference_row"> <th scope="row" class="footnote_plugin_index_combi pointer"  onclick="footnote_moveToAnchor_8742_1('footnote_plugin_tooltip_8742_1_6');"><a id="footnote_plugin_reference_8742_1_6" href="#r+8742+1+6" title="Alt+ ←" class="footnote_backlink"><span class="footnote_item_base"><span id="f+8742+1+6" class="footnote_item_anchor"></span></span>6</a></th> <td class="footnote_plugin_text">This sentence and some other explanatory language in this report are borrowed from an internal guide about forecasting written by Luke Muehlhauser.</td></tr>
+
+<tr class="footnotes_plugin_reference_row"> <th scope="row" class="footnote_plugin_index_combi pointer"  onclick="footnote_moveToAnchor_8742_1('footnote_plugin_tooltip_8742_1_7');"><a id="footnote_plugin_reference_8742_1_7" href="#r+8742+1+7" title="Alt+ ←" class="footnote_backlink"><span class="footnote_item_base"><span id="f+8742+1+7" class="footnote_item_anchor"></span></span>7</a></th> <td class="footnote_plugin_text">These intervals assume a uniform prior over <i>(0, 1)</i>. This means that, for a bin with <i>T</i> true predictions and <i>F</i> false predictions, the intervals are calculated using a <i>Beta(T+1, F+1)</i> distribution.</td></tr>
+
+<tr class="footnotes_plugin_reference_row"> <th scope="row" class="footnote_plugin_index_combi pointer"  onclick="footnote_moveToAnchor_8742_1('footnote_plugin_tooltip_8742_1_8');"><a id="footnote_plugin_reference_8742_1_8" href="#r+8742+1+8" title="Alt+ ←" class="footnote_backlink"><span class="footnote_item_base"><span id="f+8742+1+8" class="footnote_item_anchor"></span></span>8</a></th> <td class="footnote_plugin_text"></span><span style="font-weight: 400;">Detailed calibration data for each bin are provided below. Note that intervals are open to the left and closed to the right; a 30% prediction would be included in the 20-30 bin, but a 20% prediction would be included in the 10-20 bin.</span></p>
+<table>
+<tbody>
+<tr>
+<td><b>Confidence [%]</b></td>
+<td><b>True</b></td>
+<td><b>False</b></td>
+<td><b>Total</b></td>
+</tr>
+<tr>
+<td><b>0-10</b></td>
+<td><span style="font-weight: 400;">5</span></td>
+<td><span style="font-weight: 400;">39</span></td>
+<td><span style="font-weight: 400;">44</span></td>
+</tr>
+<tr>
+<td><b>10-20</b></td>
+<td><span style="font-weight: 400;">10</span></td>
+<td><span style="font-weight: 400;">32</span></td>
+<td><span style="font-weight: 400;">42</span></td>
+</tr>
+<tr>
+<td><b>20-30</b></td>
+<td><span style="font-weight: 400;">20</span></td>
+<td><span style="font-weight: 400;">53</span></td>
+<td><span style="font-weight: 400;">73</span></td>
+</tr>
+<tr>
+<td><b>30-40</b></td>
+<td><span style="font-weight: 400;">24</span></td>
+<td><span style="font-weight: 400;">36</span></td>
+<td><span style="font-weight: 400;">60</span></td>
+</tr>
+<tr>
+<td><b>40-50</b></td>
+<td><span style="font-weight: 400;">69</span></td>
+<td><span style="font-weight: 400;">82</span></td>
+<td><span style="font-weight: 400;">151</span></td>
+</tr>
+<tr>
+<td><b>50-60</b></td>
+<td><span style="font-weight: 400;">64</span></td>
+<td><span style="font-weight: 400;">36</span></td>
+<td><span style="font-weight: 400;">100</span></td>
+</tr>
+<tr>
+<td><b>60-70</b></td>
+<td><span style="font-weight: 400;">86</span></td>
+<td><span style="font-weight: 400;">44</span></td>
+<td><span style="font-weight: 400;">130</span></td>
+</tr>
+<tr>
+<td><b>70-80</b></td>
+<td><span style="font-weight: 400;">65</span></td>
+<td><span style="font-weight: 400;">29</span></td>
+<td><span style="font-weight: 400;">94</span></td>
+</tr>
+<tr>
+<td><b>80-90</b></td>
+<td><span style="font-weight: 400;">34</span></td>
+<td><span style="font-weight: 400;">7</span></td>
+<td><span style="font-weight: 400;">41</span></td>
+</tr>
+<tr>
+<td><b>90-100</b></td>
+<td><span style="font-weight: 400;">5</span></td>
+<td><span style="font-weight: 400;">3</span></td>
+<td><span style="font-weight: 400;">8</span></td>
+</tr>
+</tbody>
+</table>
+<p></td></tr>
+
+<tr class="footnotes_plugin_reference_row"> <th scope="row" class="footnote_plugin_index_combi pointer"  onclick="footnote_moveToAnchor_8742_1('footnote_plugin_tooltip_8742_1_9');"><a id="footnote_plugin_reference_8742_1_9" href="#r+8742+1+9" title="Alt+ ←" class="footnote_backlink"><span class="footnote_item_base"><span id="f+8742+1+9" class="footnote_item_anchor"></span></span>9</a></th> <td class="footnote_plugin_text">However, given that there is high variance in calibration across predictors, this may not be the best idea in all cases. For personal advice, predictors may wish to refer to their own calibration curve, or their team&#8217;s curve.</td></tr>
+
+<tr class="footnotes_plugin_reference_row"> <th scope="row" class="footnote_plugin_index_combi pointer"  onclick="footnote_moveToAnchor_8742_1('footnote_plugin_tooltip_8742_1_10');"><a id="footnote_plugin_reference_8742_1_10" href="#r+8742+1+10" title="Alt+ ←" class="footnote_backlink"><span class="footnote_item_base"><span id="f+8742+1+10" class="footnote_item_anchor"></span></span>10</a></th> <td class="footnote_plugin_text"></span><span style="font-weight: 400;">For binary events, the Brier score can be defined as</span></p>
+\( BS\,=\,\frac{1}{n} \sum_{i=1}^n (P_i\,-\,Y_i)^2 \)
+<p>Where \( i = 1,&#8230;,N \) ranges over events, \( p_i \) is the forecasted probability that the <em>i</em>-th event resolves <em>True</em>, and \( Y_i \) is the actual outcome of the <em>i</em>-th event (1 if True, 0 if False). A predictor that knows the base rate, <em>b</em>, of future events and predicts that on every event gets a Brier score of <em>b </em>* (1 &#8211; <em>b</em>). For example, if <em>b </em>= <em>50%</em> (as is roughly the case for us), the expected Brier is 0.25. A perfect predictor (100% confidence on things that happen, 0% confidence on things that don&#8217;t) would get a Brief score of 0. <span style="font-weight: 400;">A predictor that is perfectly anticorrelated with reality (predicts the exact opposite as a perfect predictor) would get a score of 1.</span></p>
+<p><span style="font-weight: 400;">The Brier score can be decomposed into a sum of 3 components as</span></p>
+\( BS\,=\,E(p\, -\,P[Y|p])^2\,-\,E(P[Y|p]\,-\,b)^2\,+\,b\,*\,(1\,-\,b) \)
+<p>Where \( i = 1 \) denotes expectation, \( p_i \) is the forecasted probability of the event \(Y\), \(P[Y|p]\) is the actual probability of \(Y\) given that the forecasted probability was \(p\), and \(b\) is the base rate of \(Y\). The components can be interpreted as follows:</p>
+<ol>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">The first one measures miscalibration. It is the mean squared error between forecasted and actual probabilities. It ranges from 0 (perfect calibration) to 1 (worst).</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">The second one measures resolution. It is the expected improvement of one’s forecasts over the blind strategy that always outputs the base rate. It ranges from 0 (worst) to </span><i><span style="font-weight: 400;">b(1-b)</span></i><span style="font-weight: 400;"> (best).</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">The third one measures the inherent uncertainty of the events being forecasted. It is just the entropy of a binary event that happens with probability </span><i><span style="font-weight: 400;">b</span></i><span style="font-weight: 400;">.</span></li>
+</ol>
+<p>In practice, because it is unlikely that any two events have the same forecasted probability, \(P[Y | p]\) is calculated by binning forecasts and averaging within each bin, i.e. the empirical estimate is \(P[Y | p]\) = (# of true predictions in that bin) / (total # of predictions in that bin). This is exactly what we do in our dashboards.</td></tr>
+
+<tr class="footnotes_plugin_reference_row"> <th scope="row" class="footnote_plugin_index_combi pointer"  onclick="footnote_moveToAnchor_8742_1('footnote_plugin_tooltip_8742_1_11');"><a id="footnote_plugin_reference_8742_1_11" href="#r+8742+1+11" title="Alt+ ←" class="footnote_backlink"><span class="footnote_item_base"><span id="f+8742+1+11" class="footnote_item_anchor"></span></span>11</a></th> <td class="footnote_plugin_text">A score of 0.25 is a reasonable baseline in our case because the base rate for past predictions happens to be very close to 50%. This means that predictors in the future could state 50% confidence on all predictions and, assuming the base rate stays the same (i.e. the population of questions that predictors sample from is stable over time), get close to perfect calibration without achieving any resolution.</td></tr>
+
+<tr class="footnotes_plugin_reference_row"> <th scope="row" class="footnote_plugin_index_combi pointer"  onclick="footnote_moveToAnchor_8742_1('footnote_plugin_tooltip_8742_1_12');"><a id="footnote_plugin_reference_8742_1_12" href="#r+8742+1+12" title="Alt+ ←" class="footnote_backlink"><span class="footnote_item_base"><span id="f+8742+1+12" class="footnote_item_anchor"></span></span>12</a></th> <td class="footnote_plugin_text">For comparison, first-year participants in the <a href="https://en.wikipedia.org/wiki/The_Good_Judgment_Project">Good Judgment Project</a> (GJP) that were not given any training got a score of 0.21 (appears as 0.42 in table 4 <a href="https://www.sas.upenn.edu/~baron/journal/16/16511/jdm16511.pdf">here</a>; Tetlock et al. scale their Brier score such that, for binary questions, we&#8217;d need to multiply our scores by 2 to get numbers with the same meaning). The Metaculus community <a href="https://www.metaculus.com/questions/track-record/">averages</a> 0.150 on binary questions as of this writing (May 2022). Both comparisons have very obvious caveats: the population of questions on GJP or Metaculus is very different from ours and both platforms calculate average Brier scores over time, taking into account updates to the initial forecast, while our grant investigators only submit one forecast and never try to refine it later.</td></tr>
+
+<tr class="footnotes_plugin_reference_row"> <th scope="row" class="footnote_plugin_index_combi pointer"  onclick="footnote_moveToAnchor_8742_1('footnote_plugin_tooltip_8742_1_13');"><a id="footnote_plugin_reference_8742_1_13" href="#r+8742+1+13" title="Alt+ ←" class="footnote_backlink"><span class="footnote_item_base"><span id="f+8742+1+13" class="footnote_item_anchor"></span></span>13</a></th> <td class="footnote_plugin_text">For a base rate of 50%, resolution ranges from 0 (worst) to 0.25 (best). OP’s resolution is 0.037.</td></tr>
+
+<tr class="footnotes_plugin_reference_row"> <th scope="row" class="footnote_plugin_index_combi pointer"  onclick="footnote_moveToAnchor_8742_1('footnote_plugin_tooltip_8742_1_14');"><a id="footnote_plugin_reference_8742_1_14" href="#r+8742+1+14" title="Alt+ ←" class="footnote_backlink"><span class="footnote_item_base"><span id="f+8742+1+14" class="footnote_item_anchor"></span></span>14</a></th> <td class="footnote_plugin_text">A caveat about this data: I&#8217;m taking the difference between &#8216;End Date&#8217; (i.e. when a prediction is ready to be assessed) and &#8216;Investigation Close Date&#8217; (the date the investigator submitted their request for conditional approval). This underestimates the time span between forecast and resolution because predictions are made before the investigation closes. This explains the fact that some time deltas are slightly negative. The most likely explanation for this is that the grant investigator wrote the prediction long before submitting the write-up for conditional approval.</td></tr>
+
+<tr class="footnotes_plugin_reference_row"> <th scope="row" class="footnote_plugin_index_combi pointer"  onclick="footnote_moveToAnchor_8742_1('footnote_plugin_tooltip_8742_1_15');"><a id="footnote_plugin_reference_8742_1_15" href="#r+8742+1+15" title="Alt+ ←" class="footnote_backlink"><span class="footnote_item_base"><span id="f+8742+1+15" class="footnote_item_anchor"></span></span>15</a></th> <td class="footnote_plugin_text">This is in line with <a href="https://coefficientgiving.org/blog/how-feasible-long-range-forecasting#footnote17_c3ndlsp">evidence from GJP</a> and (less so) <a href="https://forum.effectivealtruism.org/posts/hqkyaHLQhzuREcXSX/data-on-forecasting-accuracy-across-different-time-horizons#Brier_Scores1">Metaculus</a> showing that accuracy drops as time until question resolution increases. However, note that <a href="https://forum.effectivealtruism.org/posts/hqkyaHLQhzuREcXSX/data-on-forecasting-accuracy-across-different-time-horizons#Brier_Scores">the opposite holds for PredictionBook</a>, i.e. Brier scores tend to get better the longer the time horizon. Our working hypothesis to explain this paradoxical result is that, when users get to select the questions they forecast on (as they do on PredictionBook), they will only pick “easy” long-range questions. When the questions are chosen by external parties (as in GJP), they tend to be more similar in difficulty across time horizons. Metaculus sits somewhere in the middle, with community members posting most questions and opening them to the public. We may be able to test this hypothesis in the future by looking at data from <a href="https://www.hypermind.com/">Hypermind</a>, which should fall closer to GJP than to the others because questions on the platform are commissioned by external parties.</td></tr>
+
+<tr class="footnotes_plugin_reference_row"> <th scope="row" class="footnote_plugin_index_combi pointer"  onclick="footnote_moveToAnchor_8742_1('footnote_plugin_tooltip_8742_1_16');"><a id="footnote_plugin_reference_8742_1_16" href="#r+8742+1+16" title="Alt+ ←" class="footnote_backlink"><span class="footnote_item_base"><span id="f+8742+1+16" class="footnote_item_anchor"></span></span>16</a></th> <td class="footnote_plugin_text">This selection effect could come about through several mechanisms. One such mechanism could be picking well-defined processes more often in long-range forecasts than in short-range ones. In those cases, what matters is not the calendar time elapsed between start and end but the number and complexity of steps in the process. For example, a research grant may contain predictions about the likely output of that research (some finding or publication) that can&#8217;t be scored until the research has been conducted. If the research was delayed for some reason, or if it happens earlier than expected due to e.g. a sudden influx of funding, that doesn&#8217;t change the intrinsic difficulty of predicting anything about the research outcomes themselves.</td></tr>
+
+ </tbody> </table> </div></div><script type="text/javascript"> function footnote_expand_reference_container_8742_1() { document.getElementById('footnote_references_container_8742_1').style.display = "inline"; document.getElementById('footnotes_container_label_expand_8742_1').style.display = "none"; document.getElementById('footnotes_container_label_collapse_8742_1').style.display = "inline"; document.getElementById('footnotes_container_button_plus_8742_1').style.display = "none"; document.getElementById('footnotes_container_button_minus_8742_1').style.display = "inline"; } function footnote_collapse_reference_container_8742_1() { document.getElementById('footnote_references_container_8742_1').style.display = "none"; document.getElementById('footnotes_container_label_collapse_8742_1').style.display = "none"; document.getElementById('footnotes_container_label_expand_8742_1').style.display = "inline"; document.getElementById('footnotes_container_button_minus_8742_1').style.display = "none"; document.getElementById('footnotes_container_button_plus_8742_1').style.display = "inline"; } function footnote_moveToReference_8742_1(p_str_TargetID) { footnote_expand_reference_container_8742_1(); } function footnote_moveToAnchor_8742_1(p_str_TargetID) { /* defined to keep using standard row templates */ }</script>
+      </div>
+      </section>
+        </div>
+    </main>
+
+    <footer class="site-footer max-w-main mx-auto pb-1 px-1 lg:px-2 lg:pb-2">
+	<div class="border-1 border-lightborder lg:grid lg:grid-cols-2">
+		<div class="col-1 flex flex-col justify-between lg:border-r-1 lg:border-lightborder">
+			<div class="site-branding p-4">
+				<a href="https://coefficientgiving.org" class="font-serif fs-serif-3xl leading-[58.80px] lg:text-7xl xl:text-8xl lg:leading-[88.20px] font-normal" aria-label="Home">
+          Coefficient
+				</a>
+			</div>
+
+			<div class="flex border-b-1 border-lightborder lg:justify-between lg:border-0 lg:flex-col">
+									<nav aria-label="Footer" class="footer-navigation p-4">
+						<ul class="flex flex-col space-x-4">
+															<li>
+									<a href="https://coefficientgiving.org/about-us/careers/" class="text-sans-sm subtle-link">Careers</a>
+								</li>
+															<li>
+									<a href="https://coefficientgiving.org/media-center/" class="text-sans-sm subtle-link">Media Center</a>
+								</li>
+															<li>
+									<a href="https://coefficientgiving.org/about-us/partner-with-us/" class="text-sans-sm subtle-link">Partner With Us</a>
+								</li>
+															<li>
+									<a href="https://coefficientgiving.org/about-us/contact-us/" class="text-sans-sm subtle-link">Contact Us</a>
+								</li>
+													</ul>
+					</nav>
+													<nav aria-label="Utility" class="footer-navigation p-[17.75px] self-end lg:self-baseline">
+						<ul class="flex flex-col lg:flex-row space-x-4">
+															<li >
+									<a href="https://coefficientgiving.org/privacy-policy/" class="text-sans-sm subtle-link">Privacy Policy</a>
+								</li>
+															<li >
+									<a href="https://coefficientgiving.org/governance/" class="text-sans-sm subtle-link">Governance</a>
+								</li>
+							               <li>
+                  <a href="#" class="cky-banner-element text-sans-sm subtle-link">Your Privacy/Cookies Choices</a>
+               </li>
+						</ul>
+					</nav>
+							</div>
+		</div>
+
+		<div class="col-2 flex flex-col lg:grid lg:grid-cols-2">
+			<div class="newsletter-signup col-1 flex flex-col justify-between border-b-1 lg:border-b-0 lg:border-r-1 border-lightborder">
+				<div class="flex flex-col px-4 py-5">
+					<label for="mce-EMAIL" class="text-serif-sm leading-tight mb-[12px]">Sign up for occasional news and announcements.</label>
+            <form action="https://openphilanthropy.us12.list-manage.com/subscribe/post?u=5f851555ed522f52a8cc7157f&id=204e32798b&f_id=006c0ee9f0" method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate text-sans-sm px-5 py-3.5 rounded-[50px] border-1 border-lightborder outline-offset-[-0.50px] focus-within:outline-2 focus-within:outline-blue-500 inline-flex justify-between items-center gap-2.5 text-gray-mid w-auto lg:w-full" target="_self" novalidate="">
+              <input type="email" name="EMAIL" class="lg:w-full outline-0" id="mce-EMAIL" required="" value="" placeholder="Email">
+              <button name="subscribe" id="mc-embedded-subscribe" class="text-sans-sm text-gray justify-self-end subtle-link cursor-pointer">Subscribe</button>
+					</form>
+				</div>
+				<div>
+											<nav aria-label="Social Platforms" class="footer-navigation px-[15px] py-[20px]">
+							<ul class="flex flex-col space-x-4">
+																	<li>
+										<a href="https://x.com/coeff_giving" class="text-sans-sm subtle-link" target="_blank" rel="noopener noreferrer">X (Twitter)</a>
+									</li>
+																	<li>
+										<a href="https://www.linkedin.com/company/coefficient-giving/" class="text-sans-sm subtle-link" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+									</li>
+																	<li>
+										<a href="https://coefficientgiving.substack.com/" class="text-sans-sm subtle-link" target="_blank" rel="noopener noreferrer">Substack</a>
+									</li>
+															</ul>
+						</nav>
+										<div class="site-info border-t-1 border-lightborder px-[15px] py-[20px]">
+						<p class="text-sans-sm">&copy; 2026 Coefficient Giving. All rights reserved.</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="pattern bg-[url(../assets/footer-tile.svg)] min-h-[160px] lg:min-h-[300px] col-2">
+			</div>
+		</div>
+	</div>
+</footer>
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/coefficient-giving/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+    <!-- Pingdom Real User Monitoring -->
+    <script src="//rum-static.pingdom.net/pa-69f8b67a4ee16c0012000093.js" async></script>
+    <!-- End Pingdom Real User Monitoring -->
+    <script type="text/javascript">
+		/* MonsterInsights Scroll Tracking */
+		if ( typeof(jQuery) !== 'undefined' ) {
+		jQuery( document ).ready(function(){
+		function monsterinsights_scroll_tracking_load() {
+		if ( ( typeof(__gaTracker) !== 'undefined' && __gaTracker && __gaTracker.hasOwnProperty( "loaded" ) && __gaTracker.loaded == true ) || ( typeof(__gtagTracker) !== 'undefined' && __gtagTracker ) ) {
+		(function(factory) {
+		factory(jQuery);
+		}(function($) {
+
+		/* Scroll Depth */
+		"use strict";
+		var defaults = {
+		percentage: true
+		};
+
+		var $window = $(window),
+		cache = [],
+		scrollEventBound = false,
+		lastPixelDepth = 0;
+
+		/*
+		* Plugin
+		*/
+
+		$.scrollDepth = function(options) {
+
+		var startTime = +new Date();
+
+		options = $.extend({}, defaults, options);
+
+		/*
+		* Functions
+		*/
+
+		function sendEvent(action, label, scrollDistance, timing) {
+		if ( 'undefined' === typeof MonsterInsightsObject || 'undefined' === typeof MonsterInsightsObject.sendEvent ) {
+		return;
+		}
+			var paramName = action.toLowerCase();
+	var fieldsArray = {
+	send_to: 'G-MV05WBQCSF',
+	non_interaction: true
+	};
+	fieldsArray[paramName] = label;
+
+	if (arguments.length > 3) {
+	fieldsArray.scroll_timing = timing
+	MonsterInsightsObject.sendEvent('event', 'scroll_depth', fieldsArray);
+	} else {
+	MonsterInsightsObject.sendEvent('event', 'scroll_depth', fieldsArray);
+	}
+			}
+
+		function calculateMarks(docHeight) {
+		return {
+		'25%' : parseInt(docHeight * 0.25, 10),
+		'50%' : parseInt(docHeight * 0.50, 10),
+		'75%' : parseInt(docHeight * 0.75, 10),
+		/* Cushion to trigger 100% event in iOS */
+		'100%': docHeight - 5
+		};
+		}
+
+		function checkMarks(marks, scrollDistance, timing) {
+		/* Check each active mark */
+		$.each(marks, function(key, val) {
+		if ( $.inArray(key, cache) === -1 && scrollDistance >= val ) {
+		sendEvent('Percentage', key, scrollDistance, timing);
+		cache.push(key);
+		}
+		});
+		}
+
+		function rounded(scrollDistance) {
+		/* Returns String */
+		return (Math.floor(scrollDistance/250) * 250).toString();
+		}
+
+		function init() {
+		bindScrollDepth();
+		}
+
+		/*
+		* Public Methods
+		*/
+
+		/* Reset Scroll Depth with the originally initialized options */
+		$.scrollDepth.reset = function() {
+		cache = [];
+		lastPixelDepth = 0;
+		$window.off('scroll.scrollDepth');
+		bindScrollDepth();
+		};
+
+		/* Add DOM elements to be tracked */
+		$.scrollDepth.addElements = function(elems) {
+
+		if (typeof elems == "undefined" || !$.isArray(elems)) {
+		return;
+		}
+
+		$.merge(options.elements, elems);
+
+		/* If scroll event has been unbound from window, rebind */
+		if (!scrollEventBound) {
+		bindScrollDepth();
+		}
+
+		};
+
+		/* Remove DOM elements currently tracked */
+		$.scrollDepth.removeElements = function(elems) {
+
+		if (typeof elems == "undefined" || !$.isArray(elems)) {
+		return;
+		}
+
+		$.each(elems, function(index, elem) {
+
+		var inElementsArray = $.inArray(elem, options.elements);
+		var inCacheArray = $.inArray(elem, cache);
+
+		if (inElementsArray != -1) {
+		options.elements.splice(inElementsArray, 1);
+		}
+
+		if (inCacheArray != -1) {
+		cache.splice(inCacheArray, 1);
+		}
+
+		});
+
+		};
+
+		/*
+		* Throttle function borrowed from:
+		* Underscore.js 1.5.2
+		* https://underscorejs.org
+		* (c) 2009-2013 Jeremy Ashkenas, DocumentCloud and Investigative Reporters & Editors
+		* Underscore may be freely distributed under the MIT license.
+		*/
+
+		function throttle(func, wait) {
+		var context, args, result;
+		var timeout = null;
+		var previous = 0;
+		var later = function() {
+		previous = new Date;
+		timeout = null;
+		result = func.apply(context, args);
+		};
+		return function() {
+		var now = new Date;
+		if (!previous) previous = now;
+		var remaining = wait - (now - previous);
+		context = this;
+		args = arguments;
+		if (remaining <= 0) {
+		clearTimeout(timeout);
+		timeout = null;
+		previous = now;
+		result = func.apply(context, args);
+		} else if (!timeout) {
+		timeout = setTimeout(later, remaining);
+		}
+		return result;
+		};
+		}
+
+		/*
+		* Scroll Event
+		*/
+
+		function bindScrollDepth() {
+
+		scrollEventBound = true;
+
+		$window.on('scroll.scrollDepth', throttle(function() {
+		/*
+		* We calculate document and window height on each scroll event to
+		* account for dynamic DOM changes.
+		*/
+
+		var docHeight = $(document).height(),
+		winHeight = window.innerHeight ? window.innerHeight : $window.height(),
+		scrollDistance = $window.scrollTop() + winHeight,
+
+		/* Recalculate percentage marks */
+		marks = calculateMarks(docHeight),
+
+		/* Timing */
+		timing = +new Date - startTime;
+
+		checkMarks(marks, scrollDistance, timing);
+		}, 500));
+
+		}
+
+		init();
+		};
+
+		/* UMD export */
+		return $.scrollDepth;
+
+		}));
+
+		jQuery.scrollDepth();
+		} else {
+		setTimeout(monsterinsights_scroll_tracking_load, 200);
+		}
+		}
+		monsterinsights_scroll_tracking_load();
+		});
+		}
+		/* End MonsterInsights Scroll Tracking */
+		
+</script><script type="text/javascript" src="https://coefficientgiving.org/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3" id="jquery-ui-core-js"></script>
+<script type="text/javascript" src="https://coefficientgiving.org/wp-includes/js/jquery/ui/tooltip.min.js?ver=1.13.3" id="jquery-ui-tooltip-js"></script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js?config=default&amp;ver=1.3.13" id="mathjax-js"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://coefficientgiving.org/wp-includes/js/wp-emoji-release.min.js?ver=6.9.9"}}
+</script>
+<script type="module">
+/* <![CDATA[ */
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,"wpEmojiSettingsSupports"),o=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,r){let a;const s=(a="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),o=(s.textBaseline="top",s.font="600 32px Arial",{});return e.forEach(e=>{o[e]=t(s,e,n,r)}),o}function a(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}r.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(s));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(o),u.toString(),c.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{i(n=e.data),a.terminate(),t(n)})}catch(e){}i(n=f(o,u,c,p))}t(n)}).then(e=>{for(const n in e)r.supports[n]=e[n],r.supports.everything=r.supports.everything&&r.supports[n],"flag"!==n&&(r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&r.supports[n]);var t;r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&!r.supports.flag,r.supports.everything||((t=r.source||{}).concatemoji?a(t.concatemoji):t.wpemoji&&t.twemoji&&(a(t.twemoji),a(t.wpemoji)))});
+//# sourceURL=https://coefficientgiving.org/wp-includes/js/wp-emoji-loader.min.js
+/* ]]> */
+</script>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/algoliasearch@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/instantsearch.js@4"></script>
+    <script type="module" src="https://coefficientgiving.org/wp-content/themes/coefficient-giving/dist/js/app.5cd1b06a.js"></script>
+      </body>
+</html>

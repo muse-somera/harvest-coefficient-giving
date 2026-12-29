@@ -1,0 +1,1057 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valuing Progress — Welfare Calculator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- React, ReactDOM, Recharts loaded as UMD globals -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <!-- prop-types must be loaded before Recharts; Recharts UMD expects it as a global -->
+  <script src="https://unpkg.com/prop-types@15.8.1/prop-types.min.js"></script>
+  <script src="https://unpkg.com/recharts@2.12.7/umd/Recharts.js"></script>
+  <!-- htm: ~900 B library that replaces Babel for JSX-like syntax via tagged templates -->
+  <script src="https://unpkg.com/htm@3.1.1/dist/htm.umd.js"></script>
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #F6F6F6;
+      color: #1A1A1A;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .app-wrapper {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 56px 64px 56px;
+    }
+
+    /* Header */
+    .app-header {
+      margin-bottom: 32px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid #E5E7EB;
+    }
+    .app-title {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 2.25rem;
+      font-weight: 700;
+      color: #1A1A1A;
+      line-height: 1.2;
+    }
+    .app-subtitle {
+      font-size: 1rem;
+      color: #6B7280;
+      margin-top: 8px;
+    }
+    .app-attribution {
+      font-size: 0.75rem;
+      color: #6B7280;
+      margin-top: 4px;
+    }
+
+    /* Two-row layout: top row = controls + results, bottom row = charts */
+    .main-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+    .top-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+    @media (min-width: 1024px) {
+      .top-row { grid-template-columns: minmax(0, 540px) 1fr; }
+    }
+    /* min-width: 0 lets grid children shrink below their content size */
+    .left-col  { display: flex; flex-direction: column; gap: 20px; min-width: 0; }
+    .right-col { display: flex; flex-direction: column; gap: 24px; min-width: 0; }
+
+    /* Section heading */
+    .section-heading {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #1A1A1A;
+      margin-bottom: 12px;
+    }
+
+    /* Toggle pills */
+    .toggle-group { display: flex; gap: 8px; flex-wrap: wrap; }
+    .toggle-btn {
+      padding: 8px 20px;
+      border-radius: 9999px;
+      border: 1.5px solid #E5E7EB;
+      background: #FFFFFF;
+      color: #1A1A1A;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.875rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .toggle-btn:hover:not(.toggle-btn--active) { border-color: #006B5B; color: #006B5B; }
+    .toggle-btn--active { background: #006B5B; color: #FFFFFF; border-color: #006B5B; }
+
+    /* Parameter grid */
+    .param-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    /* min-width: 0 prevents grid items from overflowing their cells */
+    .param-card { background: #F6F6F6; border-radius: 8px; padding: 14px; min-width: 0; }
+    .param-label {
+      display: block;
+      font-size: 0.8125rem;
+      font-weight: 500;
+      color: #1A1A1A;
+      margin-bottom: 8px;
+    }
+    .param-symbol { color: #6B7280; font-style: italic; }
+    .param-input-row { display: flex; align-items: center; gap: 6px; margin-bottom: 8px; }
+    .param-text-input {
+      flex: 1;
+      min-width: 0;
+      padding: 6px 8px;
+      border: 1.5px solid #E5E7EB;
+      border-radius: 6px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.875rem;
+      background: #FFFFFF;
+      color: #1A1A1A;
+      transition: border-color 0.15s;
+    }
+    .param-text-input:focus {
+      outline: none;
+      border-color: #006B5B;
+      box-shadow: 0 0 0 2px rgba(0,107,91,0.12);
+    }
+    .param-unit { font-size: 0.75rem; color: #6B7280; white-space: nowrap; min-width: 32px; }
+
+    /* Hide number-input spin buttons — they add width and aren't needed */
+    .param-text-input::-webkit-inner-spin-button,
+    .param-text-input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+    .param-text-input { -moz-appearance: textfield; }
+
+    /* Slider — padding gives the thumb room at both ends so it isn't clipped */
+    .param-slider {
+      display: block;
+      width: calc(100% - 16px);
+      margin: 0 8px;
+      height: 4px;
+      -webkit-appearance: none; appearance: none;
+      border-radius: 2px; cursor: pointer; outline: none;
+      background: linear-gradient(to right, #006B5B var(--fill, 50%), #E5E7EB var(--fill, 50%));
+    }
+    .param-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      width: 16px; height: 16px; border-radius: 50%;
+      background: #006B5B; cursor: pointer;
+      border: 2px solid #FFFFFF;
+      box-shadow: 0 1px 4px rgba(0,107,91,0.35);
+    }
+    .param-slider::-moz-range-thumb {
+      width: 16px; height: 16px; border-radius: 50%;
+      background: #006B5B; cursor: pointer;
+      border: 2px solid #FFFFFF;
+    }
+
+    /* Collapsible */
+    .collapsible { border: 1.5px solid #E5E7EB; border-radius: 8px; background: #FFFFFF; }
+    .collapsible-header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 12px 16px; background: #FFFFFF; cursor: pointer; user-select: none;
+      font-family: 'Lora', Georgia, serif; font-size: 1rem; font-weight: 600; color: #1A1A1A;
+    }
+    .collapsible-header:hover { background: #F9F9F7; }
+    .collapsible-chevron {
+      font-size: 0.875rem; color: #6B7280;
+      transition: transform 0.2s ease; display: inline-block;
+    }
+    .collapsible-chevron--open { transform: rotate(180deg); }
+    .collapsible-body { background: #FFFFFF; padding: 16px; border-top: 1px solid #E5E7EB; }
+
+    /* Results */
+    .results-panel {
+      border: 1.5px solid #C4E0DB;
+      border-radius: 8px; padding: 20px; background: #FFFFFF;
+    }
+    .results-heading {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.1rem; font-weight: 600; color: #1A1A1A;
+      margin-bottom: 16px; padding-bottom: 10px; border-bottom: 1px solid #E5E7EB;
+    }
+
+    /* KPI cards */
+    .kpi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 20px; }
+    @media (max-width: 560px) { .kpi-grid { grid-template-columns: 1fr; } }
+    .kpi-card { background: #F6F6F6; border-radius: 8px; padding: 14px; }
+    .kpi-label {
+      font-size: 0.6rem; font-weight: 600; text-transform: uppercase;
+      letter-spacing: 0.07em; color: #6B7280; margin-bottom: 6px; line-height: 1.4;
+    }
+    .kpi-value { font-size: 1.25rem; font-weight: 700; color: #1A1A1A; line-height: 1.2; word-break: break-word; }
+
+    /* Decomp table */
+    .decomp-table { width: 100%; border-collapse: collapse; font-size: 0.8125rem; }
+    .decomp-table th {
+      padding: 8px 10px; text-align: left;
+      font-size: 0.6875rem; font-weight: 600; text-transform: uppercase;
+      letter-spacing: 0.05em; color: #6B7280; border-bottom: 2px solid #E5E7EB;
+    }
+    .decomp-table td { padding: 8px 10px; border-bottom: 1px solid #F3F4F6; }
+    .decomp-table .row-total td { font-weight: 600; background: #F9F9F9; }
+    .decomp-table .row-exact td { font-weight: 700; color: #006B5B; }
+    .decomp-table tr:last-child td { border-bottom: none; }
+
+    /* Alerts & notes */
+    .alert-danger {
+      background: #FFF5F5; border: 1.5px solid #FF5957; border-radius: 6px;
+      padding: 10px 14px; font-size: 0.8125rem; color: #B91C1C; margin-top: 4px;
+    }
+    .note-text { font-size: 0.75rem; color: #6B7280; font-style: italic; line-height: 1.5; }
+    .note-warn { color: #B45309; font-style: italic; font-size: 0.75rem; }
+
+    /* Charts */
+    .charts-3col { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    @media (max-width: 1024px) { .charts-3col { grid-template-columns: 1fr; } }
+    .chart-card {
+      background: #FFFFFF; border: 1px solid #E5E7EB;
+      border-radius: 8px; padding: 20px;
+    }
+    .chart-title { font-size: 0.875rem; font-weight: 600; color: #1A1A1A; margin-bottom: 4px; }
+    .chart-subtitle {
+      font-size: 0.75rem; color: #6B7280; font-style: italic;
+      margin-bottom: 14px; line-height: 1.4;
+    }
+
+    /* Buttons */
+    .btn-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+    .btn-outline {
+      padding: 7px 14px; border: 1.5px solid #E5E7EB; border-radius: 6px;
+      background: #FFFFFF; color: #1A1A1A; font-family: 'Inter', sans-serif;
+      font-size: 0.8125rem; font-weight: 500; cursor: pointer; transition: all 0.15s;
+    }
+    .btn-outline:hover { border-color: #006B5B; color: #006B5B; }
+
+    /* Footer */
+    .app-footer {
+      margin-top: 40px; padding-top: 20px; border-top: 1px solid #E5E7EB;
+      display: flex; flex-direction: column; gap: 6px;
+    }
+    a { color: #006B5B; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Span full grid column */
+    .span-full { grid-column: 1 / -1; }
+  </style>
+</head>
+<body>
+<div id="root"></div>
+
+<script>
+// ─────────────────────────────────────────────────────────────
+// htm bound to React.createElement — no Babel / no build step
+// ─────────────────────────────────────────────────────────────
+const html = htm.bind(React.createElement);
+
+// Recharts + React hooks
+const {
+  LineChart, Line, XAxis, YAxis, CartesianGrid,
+  Tooltip, Legend, ResponsiveContainer, ReferenceLine
+} = Recharts;
+const { useState, useEffect, useMemo, useRef } = React;
+
+// ─────────────────────────────────────────────────────────────
+// Brand colours
+// ─────────────────────────────────────────────────────────────
+const C_GREEN = '#006B5B';
+const C_BLUE  = '#92B4D6';
+const C_GRAY  = '#6B7280';
+
+// ─────────────────────────────────────────────────────────────
+// Scenario defaults & meta
+// ─────────────────────────────────────────────────────────────
+const US_DEFAULTS = {
+  a: 79, h: 0.10, L_bar: 105, g: 0.020, c0: 90000,
+  vsly: 282000, r: 0.05, mu: 0.92, n: 4200000
+};
+// World VSLY: apply the same ln_u implied by US (VSLY=282k, c0=90k) to world income.
+// ln_u = 282000/90000 − ln(90000); then VSLY_world = c_world × (ln_u + ln(c_world)).
+// c0 = 26,060 is the 2025 IMF PPP GDP per capita estimate (current prices).
+const _US_LN_U     = 282000 / 90000 - Math.log(90000);
+const _WORLD_C0    = 26060;
+const _WORLD_VSLY  = Math.round(_WORLD_C0 * (_US_LN_U + Math.log(_WORLD_C0)));
+const WORLD_DEFAULTS = {
+  a: 73, h: 0.20, L_bar: 105, g: 0.020, c0: _WORLD_C0,
+  vsly: _WORLD_VSLY, r: 0.05, mu: 0.92, n: 140000000
+};
+const SCENARIO_META = {
+  us:    { population: 335e6,  gdp: 27.4e12 },
+  world: { population: 8.1e9, gdp: 110e12  }
+};
+
+// ─────────────────────────────────────────────────────────────
+// Core model  (dt=0.1, T=300)
+// ─────────────────────────────────────────────────────────────
+function computeModel(p) {
+  const { a, h, L_bar, g, c0, ln_u, r, mu, n,
+          tau, epsilon, delta_g, delta_h, shockType } = p;
+
+  // NOTE: ln_u is not stored directly; it is derived from VSLY and c0
+  // before this function is called: ln_u = VSLY/c0 − ln(c0).
+  // Only the market rate r enters the PDV integration loop; ρ (social
+  // discount rate) is not used — it drops out of the λ(t) derivation.
+
+  const dt = 0.1;
+  const T  = 300;
+  const steps = Math.round(T / dt);
+
+  // Dynamic x-axis max: place T_ceil (when baseline LE hits L_bar) at 80% of axis
+  const T_ceil = (h > 0 && L_bar > a) ? (L_bar - a) / h : 0;
+  const xMax = Math.min(T, Math.max(100, Math.ceil(T_ceil / 0.8 / 10) * 10));
+
+  let pdv_exact = 0, pdv_life = 0, pdv_income = 0, pdv_interact = 0;
+  const chartData = [];
+
+  for (let i = 0; i <= steps; i++) {
+    const t = i * dt;
+
+    // Baseline
+    const L_t = Math.min(a + h * t, L_bar);
+    const c_t = c0 * Math.exp(g * t);
+
+    // Log consumption gap  ln(c̃_t / c_t)
+    let log_c_gap = 0;
+    if (t >= tau) {
+      if (t <= tau + epsilon) {
+        log_c_gap = delta_g * (t - tau);
+      } else {
+        log_c_gap = (shockType === 'durable')
+          ? delta_g * epsilon
+          : delta_g * epsilon * Math.pow(mu, t - (tau + epsilon));
+      }
+    }
+
+    // ΔL_raw
+    let dL_raw = 0;
+    if (t >= tau) {
+      if (t <= tau + epsilon) {
+        dL_raw = delta_h * (t - tau);
+      } else {
+        dL_raw = (shockType === 'durable')
+          ? delta_h * epsilon
+          : delta_h * epsilon * Math.pow(mu, t - (tau + epsilon));
+      }
+    }
+
+    // Ceiling application — ΔL(t) shrinks cleanly near L_bar
+    const L_tilde = Math.min(L_t + dL_raw, L_bar);
+    const dL      = L_tilde - L_t;
+
+    // Welfare gap: ln λ(t) = [ΔL/L]·ln(u·c) + ln(c̃/c) + [ΔL/L]·ln(c̃/c)
+    const ln_u_c_t  = ln_u + Math.log(c0) + g * t;   // ln(u · c_t)
+    const dL_over_L = (L_t > 0) ? dL / L_t : 0;
+
+    const ln_lambda = dL_over_L * ln_u_c_t   // life-expectancy term
+                    + log_c_gap               // income term
+                    + dL_over_L * log_c_gap;  // interaction term
+
+    const lambda_m1 = Math.exp(ln_lambda) - 1;  // exact λ(t)−1
+
+    // PDV integrand
+    const discount = Math.exp(-r * t);
+    const base     = discount * L_t * c_t * dt;
+
+    pdv_exact    += n * base * lambda_m1;
+    pdv_life     += n * base * dL_over_L * ln_u_c_t;   // first-order LE
+    pdv_income   += n * base * log_c_gap;               // first-order income
+    pdv_interact += n * base * dL_over_L * log_c_gap;  // interaction
+
+    // Chart sample at integer years 0–xMax
+    if (i % 10 === 0 && t <= xMax + 1e-9) {
+      chartData.push({
+        t:          Math.round(t),
+        c_baseline: c_t,
+        c_alt:      c_t * Math.exp(log_c_gap),
+        L_baseline: L_t,
+        L_alt:      L_tilde,
+        lambda_pct: lambda_m1 * 100
+      });
+    }
+  }
+
+  const pdv_approx = pdv_life + pdv_income + pdv_interact;
+  const approxErr  = (Math.abs(pdv_exact) > 0)
+    ? Math.abs(pdv_approx - pdv_exact) / Math.abs(pdv_exact)
+    : 0;
+
+  return { pdv_exact, pdv_life, pdv_income, pdv_interact, pdv_approx, approxErr, chartData, xMax };
+}
+
+// ─────────────────────────────────────────────────────────────
+// Formatting helpers
+// ─────────────────────────────────────────────────────────────
+function fmtPDV(val) {
+  if (!isFinite(val)) return 'N/A';
+  const sign = val < 0 ? '\u2212' : '';
+  const abs  = Math.abs(val);
+  if (abs >= 1e12) return sign + '$' + (abs / 1e12).toPrecision(3) + ' trillion';
+  if (abs >= 1e9)  return sign + '$' + (abs / 1e9).toPrecision(3)  + ' billion';
+  if (abs >= 1e6)  return sign + '$' + (abs / 1e6).toPrecision(3)  + ' million';
+  return sign + '$' + Math.round(abs).toLocaleString();
+}
+
+function fmtDollar(val) {
+  if (!isFinite(val)) return 'N/A';
+  return '$' + Math.round(Math.abs(val)).toLocaleString();
+}
+
+function fmtPct(val, d) {
+  d = d === undefined ? 2 : d;
+  if (!isFinite(val)) return 'N/A';
+  return (val * 100).toFixed(d) + '%';
+}
+
+function fmtAxisDollar(v) {
+  if (v >= 1e6) return '$' + (v / 1e6).toFixed(1) + 'M';
+  if (v >= 1e3) return '$' + (v / 1e3).toFixed(0) + 'K';
+  return '$' + v;
+}
+
+function fmtAxisPop(v, n) {
+  const pop = v * n;
+  if (pop >= 1e9) return (pop / 1e9).toFixed(1) + 'B';
+  if (pop >= 1e6) return (pop / 1e6).toFixed(0) + 'M';
+  if (pop >= 1e3) return (pop / 1e3).toFixed(0) + 'K';
+  return String(Math.round(pop));
+}
+
+// ─────────────────────────────────────────────────────────────
+// useDebounced hook
+// ─────────────────────────────────────────────────────────────
+function useDebounced(value, delay) {
+  const [dv, setDv] = useState(value);
+  useEffect(() => {
+    const t = setTimeout(() => setDv(value), delay);
+    return () => clearTimeout(t);
+  }, [value, delay]);
+  return dv;
+}
+
+// ─────────────────────────────────────────────────────────────
+// ToggleGroup
+// ─────────────────────────────────────────────────────────────
+function ToggleGroup({ options, value, onChange }) {
+  return html`
+    <div className="toggle-group">
+      ${options.map(o => html`
+        <button
+          key=${o.value}
+          className=${'toggle-btn' + (value === o.value ? ' toggle-btn--active' : '')}
+          onClick=${() => onChange(o.value)}
+          aria-pressed=${value === o.value}
+        >${o.label}</button>
+      `)}
+    </div>
+  `;
+}
+
+// ─────────────────────────────────────────────────────────────
+// ParamInput  — text input (in display units) + linked slider
+//   mult:     internal × mult = display  (e.g. 100 for rates shown as %)
+//   min/max:  in display units
+// ─────────────────────────────────────────────────────────────
+function ParamInput({ id, label, symbol, value, onChange,
+                      min, max, step, unit, mult, decimals }) {
+  mult     = mult     === undefined ? 1 : mult;
+  decimals = decimals === undefined ? 2 : decimals;
+
+  const [text, setText] = useState((value * mult).toFixed(decimals));
+  const focused = useRef(false);
+
+  useEffect(() => {
+    if (!focused.current) setText((value * mult).toFixed(decimals));
+  }, [value, mult, decimals]);
+
+  function commit(displayNum) {
+    if (!isNaN(displayNum) && isFinite(displayNum)) {
+      const internal = Math.max(min / mult, Math.min(max / mult, displayNum / mult));
+      onChange(internal);
+    }
+  }
+
+  const sliderFill = Math.max(0, Math.min(100,
+    ((value * mult - min) / (max - min)) * 100)).toFixed(1) + '%';
+
+  return html`
+    <div className="param-card">
+      <label htmlFor=${id} className="param-label">
+        ${symbol ? html`${label},\u00A0<span className="param-symbol">${symbol}</span>` : label}
+      </label>
+      <div className="param-input-row">
+        <input
+          id=${id}
+          type="number"
+          value=${text}
+          step=${step}
+          onChange=${e => { setText(e.target.value); commit(parseFloat(e.target.value)); }}
+          onFocus=${() => { focused.current = true; }}
+          onBlur=${e => {
+            focused.current = false;
+            const num = parseFloat(e.target.value);
+            const valid = !isNaN(num) && isFinite(num);
+            const clamped = valid
+              ? Math.max(min / mult, Math.min(max / mult, num / mult))
+              : value;
+            setText((clamped * mult).toFixed(decimals));
+            if (valid) onChange(clamped);
+          }}
+          className="param-text-input"
+          aria-label=${symbol ? label + ' (' + symbol + ')' : label}
+        />
+        <span className="param-unit">${unit}</span>
+      </div>
+      <input
+        type="range"
+        value=${value * mult}
+        min=${min} max=${max} step=${step}
+        style=${{ '--fill': sliderFill }}
+        onChange=${e => {
+          const dv = parseFloat(e.target.value);
+          setText(dv.toFixed(decimals));
+          onChange(dv / mult);
+        }}
+        className="param-slider"
+        aria-label=${label + ' slider'}
+      />
+    </div>
+  `;
+}
+
+// ─────────────────────────────────────────────────────────────
+// Collapsible section
+// ─────────────────────────────────────────────────────────────
+function Collapsible({ title, open, onToggle, children }) {
+  return html`
+    <div className="collapsible">
+      <div
+        className="collapsible-header"
+        onClick=${onToggle}
+        role="button"
+        tabIndex=${0}
+        aria-expanded=${open}
+        onKeyDown=${e => (e.key === 'Enter' || e.key === ' ') && onToggle()}
+      >
+        <span>${title}</span>
+        <span className=${'collapsible-chevron' + (open ? ' collapsible-chevron--open' : '')}>▾</span>
+      </div>
+      ${open && html`<div className="collapsible-body">${children}</div>`}
+    </div>
+  `;
+}
+
+// ─────────────────────────────────────────────────────────────
+// KPI card
+// ─────────────────────────────────────────────────────────────
+function KPICard({ label, value }) {
+  return html`
+    <div className="kpi-card">
+      <div className="kpi-label">${label}</div>
+      <div className="kpi-value">${value}</div>
+    </div>
+  `;
+}
+
+// ─────────────────────────────────────────────────────────────
+// Decomposition table
+// ─────────────────────────────────────────────────────────────
+function DecompTable({ results }) {
+  const { pdv_exact, pdv_life, pdv_income, pdv_interact, pdv_approx, approxErr } = results;
+
+  const rows = [
+    { name: 'Life expectancy effect', pdv: pdv_life },
+    { name: 'Income effect',          pdv: pdv_income },
+    { name: 'Interaction effect',     pdv: pdv_interact }
+  ];
+
+  function share(v) {
+    return Math.abs(pdv_approx) > 1e3
+      ? ((v / pdv_approx) * 100).toFixed(1) + '%'
+      : '\u2014';
+  }
+
+  return html`
+    <div>
+      <div style=${{ overflowX: 'auto' }}>
+        <table className="decomp-table">
+          <thead>
+            <tr>
+              <th>Component</th>
+              <th>PDV</th>
+              <th>Share of approx. total</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${rows.map(r => html`
+              <tr key=${r.name}>
+                <td>${r.name}</td>
+                <td style=${{ fontVariantNumeric: 'tabular-nums' }}>${fmtPDV(r.pdv)}</td>
+                <td>${share(r.pdv)}</td>
+              </tr>
+            `)}
+            <tr className="row-total">
+              <td><strong>Approximate total</strong></td>
+              <td style=${{ fontVariantNumeric: 'tabular-nums' }}><strong>${fmtPDV(pdv_approx)}</strong></td>
+              <td>100%</td>
+            </tr>
+            <tr className="row-exact">
+              <td><strong>Exact total</strong></td>
+              <td style=${{ fontVariantNumeric: 'tabular-nums' }}><strong>${fmtPDV(pdv_exact)}</strong></td>
+              <td>\u2014</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p className="note-text" style=${{ marginTop: 10 }}>
+        The life expectancy and income effects are first-order approximations. Their sum
+        omits the interaction term shown above. The exact total uses the full nonlinear
+        formula and is the authoritative figure.
+      </p>
+
+      ${approxErr > 0.10 && html`
+        <div className="alert-danger" style=${{ marginTop: 8 }}>
+          Note: the first-order approximation is not accurate for shocks of this size
+          (${(approxErr * 100).toFixed(1)}% deviation). The exact total is more reliable.
+        </div>
+      `}
+      ${approxErr > 0.05 && approxErr <= 0.10 && html`
+        <p className="note-warn" style=${{ marginTop: 8 }}>
+          Note: the first-order approximation differs from the exact total
+          by ${(approxErr * 100).toFixed(1)}%.
+        </p>
+      `}
+    </div>
+  `;
+}
+
+// ─────────────────────────────────────────────────────────────
+// Chart 1 — Consumption path
+// ─────────────────────────────────────────────────────────────
+function ConsumptionChart({ data, xMax }) {
+  return html`
+    <div className="chart-card">
+      <div className="chart-title">Consumption per capita over time</div>
+      <${ResponsiveContainer} width="100%" height=${230}>
+        <${LineChart} data=${data} margin=${{ top: 5, right: 20, left: 10, bottom: 30 }}>
+          <${CartesianGrid} strokeDasharray="3 3" stroke="#E5E7EB" vertical=${false} />
+          <${XAxis}
+            dataKey="t"
+            type="number"
+            domain=${[0, xMax]}
+            tick=${{ fill: C_GRAY, fontSize: 11 }}
+            label=${{ value: 'Years from now', position: 'insideBottom', offset: -12, fill: C_GRAY, fontSize: 11 }}
+          />
+          <${YAxis}
+            tickFormatter=${fmtAxisDollar}
+            tick=${{ fill: C_GRAY, fontSize: 11 }}
+            width=${58}
+          />
+          <${Tooltip}
+            formatter=${(v, name) => ['$' + Math.round(v).toLocaleString(), name]}
+            labelFormatter=${t => 'Year ' + t}
+            contentStyle=${{ fontSize: 12 }}
+          />
+          <${Legend} verticalAlign="top" wrapperStyle=${{ fontSize: 12, paddingBottom: 4 }} />
+          <${Line} type="monotone" dataKey="c_baseline" name="Baseline"
+            stroke=${C_BLUE} dot=${false} strokeWidth=${2} />
+          <${Line} type="monotone" dataKey="c_alt" name="Alternative"
+            stroke=${C_GREEN} strokeDasharray="6 3" dot=${false} strokeWidth=${2} />
+        </${LineChart}>
+      </${ResponsiveContainer}>
+    </div>
+  `;
+}
+
+// ─────────────────────────────────────────────────────────────
+// Chart 2 — Life expectancy / population (dual Y-axis)
+// ─────────────────────────────────────────────────────────────
+function LifeExpChart({ data, n, xMax }) {
+  const leVals = data.flatMap(d => [d.L_baseline, d.L_alt]).filter(isFinite);
+  const leMin = leVals.length ? Math.min.apply(null, leVals) : 0;
+  const leMax = leVals.length ? Math.max.apply(null, leVals) : 100;
+  const pad = Math.max((leMax - leMin) * 0.06, 0.5);
+  const domainMin = Math.max(0, leMin - pad);
+  const domainMax = leMax + pad;
+
+  const tickFmtRight = v => fmtAxisPop(v, n);
+
+  return html`
+    <div className="chart-card">
+      <div className="chart-title">Life expectancy and cohort population over time</div>
+      <${ResponsiveContainer} width="100%" height=${230}>
+        <${LineChart} data=${data} margin=${{ top: 5, right: 72, left: 10, bottom: 30 }}>
+          <${CartesianGrid} strokeDasharray="3 3" stroke="#E5E7EB" vertical=${false} />
+          <${XAxis}
+            dataKey="t"
+            type="number"
+            domain=${[0, xMax]}
+            tick=${{ fill: C_GRAY, fontSize: 11 }}
+            label=${{ value: 'Years from now', position: 'insideBottom', offset: -12, fill: C_GRAY, fontSize: 11 }}
+          />
+          <${YAxis}
+            yAxisId="left"
+            domain=${[domainMin, domainMax]}
+            tickFormatter=${v => v.toFixed(0)}
+            tick=${{ fill: C_GRAY, fontSize: 11 }}
+            label=${{ value: 'Life expectancy', angle: -90, position: 'insideLeft', offset: 10, style: { textAnchor: 'middle' }, fill: C_GRAY, fontSize: 10 }}
+            width=${52}
+          />
+          <${YAxis}
+            yAxisId="right"
+            orientation="right"
+            domain=${[domainMin, domainMax]}
+            tickFormatter=${tickFmtRight}
+            tick=${{ fill: C_GRAY, fontSize: 10 }}
+            label=${{ value: 'Population', angle: 90, position: 'insideRight', offset: 10, style: { textAnchor: 'middle' }, fill: C_GRAY, fontSize: 10 }}
+            width=${58}
+          />
+          <${Tooltip}
+            formatter=${(v, name) => [v.toFixed(2) + ' yrs  /  ' + fmtAxisPop(v, n) + ' people', name]}
+            labelFormatter=${t => 'Year ' + t}
+            contentStyle=${{ fontSize: 12 }}
+          />
+          <${Legend} verticalAlign="top" wrapperStyle=${{ fontSize: 12, paddingBottom: 4 }} />
+          <${Line} yAxisId="left" type="monotone" dataKey="L_baseline" name="Baseline"
+            stroke=${C_BLUE} dot=${false} strokeWidth=${2} />
+          <${Line} yAxisId="left" type="monotone" dataKey="L_alt" name="Alternative"
+            stroke=${C_GREEN} strokeDasharray="6 3" dot=${false} strokeWidth=${2} />
+          <${Line} yAxisId="right" dataKey="L_alt" stroke="none" strokeWidth=${0}
+            dot=${false} legendType="none" isAnimationActive=${false} />
+        </${LineChart}>
+      </${ResponsiveContainer}>
+      <p className="note-text" style=${{ marginTop: 6 }}>
+        Population per cohort = n \xd7 L(t). The right axis shows the implied cohort population for the selected n.
+      </p>
+    </div>
+  `;
+}
+
+// ─────────────────────────────────────────────────────────────
+// Chart 3 — λ(t) welfare gap
+// ─────────────────────────────────────────────────────────────
+function LambdaChart({ data, xMax }) {
+  const vals = data.map(d => d.lambda_pct).filter(isFinite);
+  const vMax = vals.length ? Math.max.apply(null, vals) : 1;
+  const vMin = vals.length ? Math.min.apply(null, vals) : 0;
+  const pad  = Math.max((vMax - vMin) * 0.12, 0.05);
+
+  return html`
+    <div className="chart-card">
+      <div className="chart-title">Consumption-equivalent welfare gap over time</div>
+      <div className="chart-subtitle">
+        Percentage by which consumption would need to rise in the baseline world to match
+        welfare in the alternative world
+      </div>
+      <${ResponsiveContainer} width="100%" height=${210}>
+        <${LineChart} data=${data} margin=${{ top: 5, right: 20, left: 10, bottom: 30 }}>
+          <${CartesianGrid} strokeDasharray="3 3" stroke="#E5E7EB" vertical=${false} />
+          <${XAxis}
+            dataKey="t"
+            type="number"
+            domain=${[0, xMax]}
+            tick=${{ fill: C_GRAY, fontSize: 11 }}
+            label=${{ value: 'Years from now', position: 'insideBottom', offset: -12, fill: C_GRAY, fontSize: 11 }}
+          />
+          <${YAxis}
+            domain=${[Math.min(vMin - pad, -0.05), vMax + pad]}
+            tickFormatter=${v => v.toFixed(2) + '%'}
+            tick=${{ fill: C_GRAY, fontSize: 11 }}
+            width=${58}
+          />
+          <${Tooltip}
+            formatter=${v => [v.toFixed(4) + '%', '\u03bb(t) \u2212 1']}
+            labelFormatter=${t => 'Year ' + t}
+            contentStyle=${{ fontSize: 12 }}
+          />
+          <${ReferenceLine} y=${0} stroke=${C_GRAY} strokeDasharray="4 2" strokeWidth=${1} />
+          <${Line} type="monotone" dataKey="lambda_pct" name="Welfare gap"
+            stroke=${C_GREEN} dot=${false} strokeWidth=${2} />
+        </${LineChart}>
+      </${ResponsiveContainer}>
+    </div>
+  `;
+}
+
+// ─────────────────────────────────────────────────────────────
+// Main App
+// ─────────────────────────────────────────────────────────────
+function App() {
+  const [scenario, setScenario] = useState('us');
+  const [sp, setSp]             = useState(US_DEFAULTS);  // scenario params
+
+  // Shock params — preserved when scenario changes
+  const [tau,       setTau]       = useState(0);
+  const [epsilon,   setEpsilon]   = useState(1);
+  const [delta_g,   setDeltaG]   = useState(0.02);
+  const [delta_h,   setDeltaH]   = useState(0.10);
+  const [shockType, setShockType] = useState('durable');
+
+  const [discountOpen, setDiscountOpen] = useState(false);
+  const [advancedOpen, setAdvancedOpen] = useState(false);
+
+  // Merge all params — ln_u is derived from VSLY and c0: ln_u = VSLY/c0 − ln(c0)
+  const allParams = useMemo(() => ({
+    ...sp,
+    ln_u: sp.vsly / sp.c0 - Math.log(sp.c0),
+    tau, epsilon, delta_g, delta_h, shockType
+  }), [sp, tau, epsilon, delta_g, delta_h, shockType]);
+
+  const dp      = useDebounced(allParams, 150);  // debounced for compute
+  const diverges = dp.r < dp.g;
+
+  const results = useMemo(() => {
+    if (diverges) return {
+      error: 'diverge', chartData: [],
+      pdv_exact: 0, pdv_life: 0, pdv_income: 0,
+      pdv_interact: 0, pdv_approx: 0, approxErr: 0
+    };
+    return computeModel(dp);
+  }, [dp, diverges]);
+
+  const meta     = SCENARIO_META[scenario];
+  const spUpdate = key => val => setSp(p => Object.assign({}, p, { [key]: val }));
+
+  function loadScenario(sc) {
+    setScenario(sc);
+    setSp(sc === 'us' ? US_DEFAULTS : WORLD_DEFAULTS);
+  }
+
+  return html`
+    <div className="app-wrapper">
+
+      <header className="app-header">
+        <h1 className="app-title">Valuing Progress</h1>
+        <p className="app-subtitle">A welfare calculator for economic growth and health improvements</p>
+        <p className="app-attribution">
+          Based on Jones & Klenow (2016) and Adhami, Bils, Jones & Klenow (2025)
+        </p>
+      </header>
+
+      <div className="main-grid">
+
+        <!-- ═══ TOP ROW: Controls + Results ═══ -->
+        <div className="top-row">
+
+          <!-- LEFT: Controls -->
+          <div className="left-col">
+
+<div style=${{ display: 'flex', gap: '40px', flexWrap: 'wrap' }}>
+
+            <!-- Scenario -->
+            <div>
+              <h2 className="section-heading">Scenario</h2>
+              <${ToggleGroup}
+                options=${[
+                  { value: 'us',    label: 'United States' },
+                  { value: 'world', label: 'World' }
+                ]}
+                value=${scenario}
+                onChange=${loadScenario}
+              />
+            </div>
+
+            <!-- Shock type -->
+            <div>
+              <h2 className="section-heading">Shock type</h2>
+              <${ToggleGroup}
+                options=${[
+                  { value: 'durable',    label: 'Durable' },
+                  { value: 'transitory', label: 'Transitory' }
+                ]}
+                value=${shockType}
+                onChange=${setShockType}
+              />
+            </div>
+
+</div>
+
+            <!-- Tier 1: Shock parameters -->
+            <div>
+              <h2 className="section-heading">Shock parameters</h2>
+              <div className="param-grid">
+                <${ParamInput} id="delta_g" label="Growth boost"
+                  value=${delta_g} onChange=${setDeltaG}
+                  min=${0} max=${20} step=${0.01} unit="pp"
+                  mult=${100} decimals=${2} />
+                <${ParamInput} id="delta_h" label="Life expectancy boost"
+                  value=${delta_h} onChange=${setDeltaH}
+                  min=${0} max=${1.0} step=${0.001} unit="yr/yr"
+                  mult=${1} decimals=${3} />
+                <${ParamInput} id="tau" label="Shock delay"
+                  value=${tau} onChange=${setTau}
+                  min=${0} max=${100} step=${0.5} unit="years"
+                  mult=${1} decimals=${1} />
+                <${ParamInput} id="epsilon" label="Duration"
+                  value=${epsilon} onChange=${setEpsilon}
+                  min=${0.1} max=${10} step=${0.1} unit="years"
+                  mult=${1} decimals=${1} />
+                ${shockType === 'transitory' && html`
+                  <div className="span-full">
+                    <${ParamInput} id="mu" label="AR(1) persistence"
+                      value=${sp.mu} onChange=${spUpdate('mu')}
+                      min=${0.5} max=${0.999} step=${0.001} unit=""
+                      mult=${1} decimals=${3} />
+                  </div>
+                `}
+              </div>
+            </div>
+
+            <!-- Tier 2: Discount rate -->
+            <${Collapsible}
+              title="Discount rate"
+              open=${discountOpen}
+              onToggle=${() => setDiscountOpen(o => !o)}
+            >
+              <div className="param-grid">
+                <${ParamInput} id="r" label="Market interest rate"
+                  value=${sp.r} onChange=${spUpdate('r')}
+                  min=${0} max=${15} step=${0.1} unit="%"
+                  mult=${100} decimals=${2} />
+              </div>
+              ${diverges && html`
+                <div className="alert-danger" style=${{ marginTop: 10 }}>
+                  Warning: r (${(dp.r * 100).toFixed(2)}%) &lt; g (${(dp.g * 100).toFixed(2)}%).
+                  The PDV integral diverges. Please increase r or decrease g.
+                </div>
+              `}
+            </${Collapsible}>
+
+            <!-- Tier 3: Advanced parameters -->
+            <${Collapsible}
+              title="Advanced parameters"
+              open=${advancedOpen}
+              onToggle=${() => setAdvancedOpen(o => !o)}
+            >
+              <div className="param-grid">
+                <${ParamInput} id="a" label="Current life expectancy"
+                  value=${sp.a} onChange=${spUpdate('a')}
+                  min=${50} max=${85} step=${0.5} unit="years"
+                  mult=${1} decimals=${1} />
+                <${ParamInput} id="h" label="Life expectancy growth rate"
+                  value=${sp.h} onChange=${spUpdate('h')}
+                  min=${0} max=${0.5} step=${0.01} unit="yr/yr"
+                  mult=${1} decimals=${2} />
+                <${ParamInput} id="L_bar" label="Life expectancy ceiling"
+                  value=${sp.L_bar} onChange=${spUpdate('L_bar')}
+                  min=${75} max=${120} step=${1} unit="years"
+                  mult=${1} decimals=${0} />
+                <${ParamInput} id="g" label="Consumption growth"
+                  value=${sp.g} onChange=${spUpdate('g')}
+                  min=${0.005} max=${0.05} step=${0.001} unit="yr\u207b\xb9"
+                  mult=${1} decimals=${3} />
+                <${ParamInput} id="c0" label="Initial income"
+                  value=${sp.c0} onChange=${spUpdate('c0')}
+                  min=${1000} max=${200000} step=${100} unit="$/yr"
+                  mult=${1} decimals=${0} />
+                <${ParamInput} id="vsly" label="Statistical life-year value"
+                  value=${sp.vsly} onChange=${spUpdate('vsly')}
+                  min=${10000} max=${1000000} step=${1000} unit="$/yr"
+                  mult=${1} decimals=${0} />
+                <div className="span-full">
+                  <${ParamInput} id="n" label="Annual birth cohort"
+                    value=${sp.n} onChange=${spUpdate('n')}
+                    min=${1} max=${200000000} step=${1} unit=""
+                    mult=${1} decimals=${0} />
+                </div>
+              </div>
+              <div className="btn-row">
+                <button className="btn-outline" onClick=${() => loadScenario('us')}>
+                  Reset to US defaults
+                </button>
+                <button className="btn-outline" onClick=${() => loadScenario('world')}>
+                  Reset to World defaults
+                </button>
+              </div>
+            </${Collapsible}>
+
+          </div><!-- end left-col -->
+
+          <!-- RIGHT: Results -->
+          <div className="right-col">
+            ${diverges
+              ? html`
+                <div className="alert-danger">
+                  <strong>Computation disabled.</strong>
+                  The market interest rate r (${(dp.r * 100).toFixed(2)}%) is below the
+                  consumption growth rate g (${(dp.g * 100).toFixed(2)}%).
+                  The PDV integral diverges. Please increase r or decrease g.
+                </div>
+              `
+              : html`
+                <div className="results-panel">
+                  <div className="results-heading">Results</div>
+                  <div className="kpi-grid">
+                    <${KPICard}
+                      label="Total welfare gain (PDV)"
+                      value=${fmtPDV(results.pdv_exact)}
+                    />
+                    <${KPICard}
+                      label="Per-person welfare gain (today's population)"
+                      value=${fmtDollar(results.pdv_exact / meta.population)}
+                    />
+                    <${KPICard}
+                      label="As a share of annual GDP"
+                      value=${fmtPct(results.pdv_exact / meta.gdp)}
+                    />
+                  </div>
+                  <${DecompTable} results=${results} />
+                  <p className="note-text" style=${{ marginTop: 14 }}>
+                    Birth cohort size is calibrated so that births \xd7 life expectancy
+                    approximates current population: ~4.2M for the US, ~140M for the world.
+                  </p>
+                </div>
+              `
+            }
+          </div><!-- end right-col -->
+
+        </div><!-- end top-row -->
+
+        <!-- ═══ BOTTOM ROW: Charts (full width, 3 columns) ═══ -->
+        <div className="charts-3col">
+          <${ConsumptionChart} data=${results.chartData} xMax=${results.xMax} />
+          <${LifeExpChart} data=${results.chartData} n=${dp.n} xMax=${results.xMax} />
+          <${LambdaChart} data=${results.chartData} xMax=${results.xMax} />
+        </div>
+
+      </div><!-- end main-grid -->
+
+      <footer className="app-footer">
+        <p className="note-text">
+          The calculator projects baseline and alternative paths over 300 years in
+          0.1-year steps. The exact welfare gain uses the full nonlinear formula;
+          the income and life-expectancy breakdown is a first-order approximation,
+          accurate for small shocks.
+        </p>
+        <p className="note-text"><a href="https://coefficientgiving.org/research/what-is-progress-worth/">Read the methodology essay \u2192</a></p>
+        <p className="note-text"><a href="https://github.com/mattclancy-cogi/valuing-progress-model" target="_blank">Model code on GitHub \u2192</a></p>
+      </footer>
+
+    </div>
+  `;
+}
+
+// ─────────────────────────────────────────────────────────────
+// Mount
+// ─────────────────────────────────────────────────────────────
+ReactDOM.createRoot(document.getElementById('root')).render(html`<${App} />`);
+</script>
+</body>
+</html>
